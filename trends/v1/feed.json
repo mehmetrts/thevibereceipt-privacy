@@ -12,60 +12,60 @@
     "tr": "LOW BUDGET AMANDA"
    },
    "tagline": {
-    "en": "Its own paper, characters and stamp. Only 1 in stock.",
-    "tr": "Kendi kâğıdı, karakterleri ve damgası var. Stokta 1 adet."
+    "en": "Five properties, one mews house and its own stamp.",
+    "tr": "Beş mülk, tek bir ev ve kendine ait bir damga."
    },
    "items": {
     "en": [
      [
-      "Mews house",
+      "Mansion",
+      "Belgravia"
+     ],
+     [
+      "Another one",
+      "Chelsea"
+     ],
+     [
+      "Two more",
+      "Jersey"
+     ],
+     [
+      "The fifth",
+      "Don't ask"
+     ],
+     [
+      "Your mews house",
       "x1 (only)"
      ],
      [
-      "Other properties",
-      "Loading"
-     ],
-     [
-      "Budget",
-      "Ghosted me"
-     ],
-     [
-      "Indoor shades",
-      "Mandatory"
-     ],
-     [
-      "Clapback",
-      "Same-day"
-     ],
-     [
-      "Unbothered",
-      "100%"
+      "Jealousy",
+      "On the house"
      ]
     ],
     "tr": [
      [
-      "Ev",
+      "Malikâne",
+      "Belgravia"
+     ],
+     [
+      "Bir tane daha",
+      "Chelsea"
+     ],
+     [
+      "İki tane daha",
+      "Jersey"
+     ],
+     [
+      "Beşincisi",
+      "Sorma"
+     ],
+     [
+      "Senin evin",
       "1 adet (tek)"
      ],
      [
-      "Diğer evler",
-      "Yükleniyor"
-     ],
-     [
-      "Bütçe",
-      "Firarda"
-     ],
-     [
-      "Evde gözlük",
-      "Zorunlu"
-     ],
-     [
-      "Laf sokma",
-      "Kargo bedava"
-     ],
-     [
-      "Umursama",
-      "%0"
+      "Kıskançlık",
+      "İkramımız"
      ]
     ]
    },
@@ -80,8 +80,8 @@
    },
    "art": {
     "header": {
-     "file": "lba_header.webp",
-     "sha256": "7542f383af2352ac5a19afbe42462441c2c894ef8814710db2ba2dc18d3aee43"
+     "file": "lba2_header.webp",
+     "sha256": "72145df480ef07aa5fae8eb19b9e9f8a99ee01a59364cd89e73ca9e2c3bea307"
     },
     "footer": {
      "file": "lba_footer.webp",
@@ -89,61 +89,61 @@
     }
    },
    "stamp": {
-    "file": "lba_stamp.webp",
+    "file": "lba2_stamp.webp",
     "x": 0,
     "y": 0,
     "scale": 0.95,
     "rotation": -14,
-    "sha256": "4e52f7f49a78472e0fa1380d6c82624f96c95ca90003c5cc9055ce7cb98a2889"
+    "sha256": "844ea36990e8bdc444b3d7635e68404ec7aa6cdc8a136a9c4d54a4549b1a720c"
    },
    "words": {
     "shop": {
-     "en": "THE ONLY MEWS",
-     "tr": "TEK EV EMLAK"
+     "en": "FIVE KEYS ESTATES",
+     "tr": "BEŞ ANAHTAR EMLAK"
     },
     "address": {
-     "en": "No. 1 of 1, Drama Lane, London-ish",
-     "tr": "Drama Sk. No:1 (başka yok)"
+     "en": "The Mansion, Belgravia (all mine)",
+     "tr": "Malikâne, Belgravia (hepsi benim)"
     },
     "cashier": {
-     "en": "HOUSE NO. 5 (JUDGING)",
-     "tr": "5 NO’LU EV (YARGILIYOR)"
+     "en": "LADY OF THE MANSION",
+     "tr": "MALİKÂNENİN HANIMI"
     },
     "taxLabel": {
-     "en": "DRAMA TAX (200%)",
-     "tr": "DRAMA VERGİSİ (%200)"
+     "en": "COUNTRYSIDE TO ENGLAND",
+     "tr": "KÖYDEN İNGİLTERE'YE"
     },
     "taxValue": {
-     "en": "INCLUDED",
-     "tr": "DAHİL"
+     "en": "AT 25",
+     "tr": "25 YAŞINDA"
     },
     "total": {
-     "en": "LOW BUDGET, HIGH DRAMA",
-     "tr": "BÜTÇE DÜŞÜK, DRAMA YÜKSEK"
+     "en": "5 PROPERTIES TO 1",
+     "tr": "5 EVE KARŞI 1 EV"
     },
     "payMethod": {
-     "en": "ATTITUDE",
-     "tr": "TRİP"
+     "en": "MY OWN MONEY",
+     "tr": "KENDİ PARAM"
     },
     "payChange": {
-     "en": "NO REFUNDS",
-     "tr": "İADE YOK"
+     "en": "ALL OWNED",
+     "tr": "HEPSİ TAPULU"
     },
     "vibeType": {
-     "en": "LIVES RENT-FREE",
-     "tr": "AKLINDA KİRASIZ"
+     "en": "LANDLADY ENERGY",
+     "tr": "EV SAHİBİ ENERJİSİ"
     },
     "coupon": {
-     "en": "1 FREE SIDE-EYE (NOT VALID AT REUNIONS)",
-     "tr": "1 YAN BAKIŞ BEDAVA (GÜNLERDE GEÇMEZ)"
+     "en": "1 REMINDER THAT IT IS A MANSION (VALID AGAIN)",
+     "tr": "1 HATIRLATMA: ORASI MALİKÂNE (TEKRAR GEÇERLİ)"
     },
     "fortune": {
-     "en": "One door is enough if you know how to make an entrance.",
-     "tr": "Girişin iyiyse tek kapı da yeter."
+     "en": "Count your keys before you clap back.",
+     "tr": "Laf sokmadan önce anahtarlarını say."
     },
     "closing": {
-     "en": "THANK YOU, NOW LEAVE MY MEWS",
-     "tr": "TEŞEKKÜRLER, ŞİMDİ EVİMDEN ÇIK"
+     "en": "THANK YOU, MIND THE MEWS",
+     "tr": "TEŞEKKÜRLER, KAPIYI ÇEKİN"
     }
    }
   }
