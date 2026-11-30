@@ -23,11 +23,11 @@
      ],
      [
       "Other properties",
-      "Loading..."
+      "Loading"
      ],
      [
       "Budget",
-      "Left the chat"
+      "Ghosted me"
      ],
      [
       "Indoor shades",
@@ -49,11 +49,11 @@
      ],
      [
       "Diğer evler",
-      "Yükleniyor..."
+      "Yükleniyor"
      ],
      [
       "Bütçe",
-      "Gruptan ayrıldı"
+      "Firarda"
      ],
      [
       "Evde gözlük",
@@ -90,8 +90,8 @@
    },
    "stamp": {
     "file": "lba_stamp.webp",
-    "x": 0.27,
-    "y": 4.12,
+    "x": 0,
+    "y": 0,
     "scale": 1.15,
     "rotation": -14,
     "sha256": "4e52f7f49a78472e0fa1380d6c82624f96c95ca90003c5cc9055ce7cb98a2889"
