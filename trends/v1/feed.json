@@ -443,6 +443,7 @@
   {
    "id": "trend_art_mona",
    "minApp": 23,
+   "unlock": "ad",
    "from": "2026-12-01",
    "until": "2026-12-08",
    "title": {
