@@ -146,6 +146,154 @@
      "tr": "TEŞEKKÜRLER, KAPIYI ÇEKİN"
     }
    }
+  },
+  {
+   "id": "trend_kitchen_doctor",
+   "minApp": 23,
+   "from": "2026-11-30",
+   "until": "2026-12-14",
+   "regions": [
+    "TR"
+   ],
+   "title": {
+    "en": "IS THERE A DOCTOR?",
+    "tr": "DOKTOR YOK MU?"
+   },
+   "tagline": {
+    "en": "Sick, dramatic, faster than a slipper.",
+    "tr": "Hasta, dramatik, terlikten hızlı."
+   },
+   "items": {
+    "en": [
+     [
+      "Lights on",
+      "Panic"
+     ],
+     [
+      "Slipper",
+      "Incoming"
+     ],
+     [
+      "Flu act",
+      "It worked"
+     ],
+     [
+      "Night shift",
+      "3 a.m."
+     ],
+     [
+      "Crumb",
+      "Feast"
+     ],
+     [
+      "Landlord",
+      "Screamed"
+     ]
+    ],
+    "tr": [
+     [
+      "Işık yanınca",
+      "Panik"
+     ],
+     [
+      "Terlik",
+      "Yaklaşıyor"
+     ],
+     [
+      "Grip numarası",
+      "Tuttu"
+     ],
+     [
+      "Gece mesaisi",
+      "03.00"
+     ],
+     [
+      "Kırıntı",
+      "Ziyafet"
+     ],
+     [
+      "Ev sahibi",
+      "Çığlık attı"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#DDF6D6",
+    "ink": "#10281C",
+    "accent": "#FF6B35",
+    "art": {
+     "file": "roach_paper.webp",
+     "sha256": "60113bd90b614990607fb52ee950df289cd230a760a82869d5b74e232736eb52"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "roach_header.webp",
+     "sha256": "3c8e5cbbde3464fc5837d60c14ee71f6c1fe31d815c2921b999708869cba2734"
+    },
+    "footer": {
+     "file": "roach_footer.webp",
+     "sha256": "fa8e257ff9de2555ac2d973fa6ec47465a8e3533d1f0a74ad615d012e7b5919a"
+    }
+   },
+   "stamp": {
+    "file": "roach_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -10,
+    "sha256": "28607f4ed5cc5ccf0cebfe7edd1eb0fd0e6d5c0156f159520050482baeec65dd"
+   },
+   "words": {
+    "shop": {
+     "en": "KITCHEN CLINIC",
+     "tr": "MUTFAK DOLABI A.Ş."
+    },
+    "address": {
+     "en": "Behind the fridge, floor 0",
+     "tr": "Buzdolabı arkası, zemin kat"
+    },
+    "cashier": {
+     "en": "BUG ON DUTY",
+     "tr": "NÖBETÇİ BÖCEK"
+    },
+    "taxLabel": {
+     "en": "EXAM",
+     "tr": "MUAYENE"
+    },
+    "taxValue": {
+     "en": "WALK-IN ONLY",
+     "tr": "RANDEVUSUZ"
+    },
+    "total": {
+     "en": "ESCAPED A SLIPPER",
+     "tr": "TERLİKTEN KAÇIŞ"
+    },
+    "payMethod": {
+     "en": "CRUMBS",
+     "tr": "KIRINTI"
+    },
+    "payChange": {
+     "en": "KEEP IT",
+     "tr": "ÜSTÜ KALSIN"
+    },
+    "vibeType": {
+     "en": "FAST AND NOCTURNAL",
+     "tr": "HIZLI VE GECECİ"
+    },
+    "coupon": {
+     "en": "1 NIGHT, LIGHTS OFF",
+     "tr": "1 GECE IŞIK YANMADAN"
+    },
+    "fortune": {
+     "en": "The slipper lands. You are long gone.",
+     "tr": "Terlik iner, sen çoktan dolaptasın."
+    },
+    "closing": {
+     "en": "GET WELL, LIGHTS OUT",
+     "tr": "GEÇMİŞ OLSUN, IŞIĞI KAPAT"
+    }
+   }
   }
  ]
 }
