@@ -294,6 +294,151 @@
      "tr": "GEÇMİŞ OLSUN, IŞIĞI KAPAT"
     }
    }
+  },
+  {
+   "id": "trend_december_defrost",
+   "minApp": 23,
+   "from": "2026-12-01",
+   "until": "2026-12-26",
+   "title": {
+    "en": "DECEMBER DEFROST",
+    "tr": "ARALIK ÇÖZÜLMESİ"
+   },
+   "tagline": {
+    "en": "Eleven months in the freezer. It is out.",
+    "tr": "On bir ay buzluktaydı. Çıktı."
+   },
+   "items": {
+    "en": [
+     [
+      "Defrosting fee",
+      "11 months"
+     ],
+     [
+      "Tree",
+      "Too early"
+     ],
+     [
+      "Jingle",
+      "On repeat"
+     ],
+     [
+      "Glitter",
+      "Forever"
+     ],
+     [
+      "Fairy lights",
+      "1 works"
+     ],
+     [
+      "Calories",
+      "On hold"
+     ]
+    ],
+    "tr": [
+     [
+      "Buz çözme",
+      "11 ay"
+     ],
+     [
+      "Ağaç",
+      "Çok erken"
+     ],
+     [
+      "Çıngırak",
+      "Döngüde"
+     ],
+     [
+      "Sim",
+      "Ömürlük"
+     ],
+     [
+      "Işıklar",
+      "1'i yanıyor"
+     ],
+     [
+      "Kalori",
+      "Beklemede"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#CFEFFF",
+    "ink": "#0B2545",
+    "accent": "#D62839",
+    "art": {
+     "file": "frost_paper.webp",
+     "sha256": "35033f5fd749a03671de494eac3b9ebda4c49e0b39abd6c7e55d3071e990160f"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "frost_header.webp",
+     "sha256": "3c84abbfdfd1f18b0ee5f7751f4674e8d1be7e55274e94dae020e457c887937f"
+    },
+    "footer": {
+     "file": "frost_footer.webp",
+     "sha256": "aaa4f2389f2f427c3afee03d510c99e8a4116e0c61c3608e64fa41f072c6b393"
+    }
+   },
+   "stamp": {
+    "file": "frost_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": 10,
+    "sha256": "c791253f220c797c6f5fba756d1b400041faeac1ce6b5e04cd0d2ec2f961049a"
+   },
+   "words": {
+    "shop": {
+     "en": "SEASONAL FREEZER CO.",
+     "tr": "MEVSİMLİK BUZLUK"
+    },
+    "address": {
+     "en": "Shelf 12, behind the peas",
+     "tr": "12. raf, bezelyelerin arkası"
+    },
+    "cashier": {
+     "en": "MELTING ICE CUBE",
+     "tr": "ERİYEN BUZ KÜPÜ"
+    },
+    "taxLabel": {
+     "en": "EARLY BIRD TAX",
+     "tr": "ACELECİ VERGİSİ"
+    },
+    "taxValue": {
+     "en": "PAID IN NOVEMBER",
+     "tr": "KASIMDA ÖDENDİ"
+    },
+    "total": {
+     "en": "25 DAYS OF NOISE",
+     "tr": "31 GÜN GÜRÜLTÜ"
+    },
+    "payMethod": {
+     "en": "HOT COCOA",
+     "tr": "SALEP"
+    },
+    "payChange": {
+     "en": "KEEP THE FOAM",
+     "tr": "TARÇINI BOL"
+    },
+    "vibeType": {
+     "en": "FESTIVE, UNWILLING",
+     "tr": "İSTEMEDEN NEŞELİ"
+    },
+    "coupon": {
+     "en": "1 DAY WITHOUT THAT SONG",
+     "tr": "O ŞARKI OLMADAN 1 GÜN"
+    },
+    "fortune": {
+     "en": "One bulb is enough to call it decorated.",
+     "tr": "Tek ampul yanıyorsa süslenmiş sayılır."
+    },
+    "closing": {
+     "en": "PLEASE REFREEZE IN JANUARY",
+     "tr": "OCAKTA TEKRAR DONDURUNUZ"
+    }
+   }
   }
  ]
 }
