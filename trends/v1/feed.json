@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "removed": [],
+ "trends": [
+  {
+   "id": "trend_low_budget_amanda",
+   "minApp": 23,
+   "from": "2026-11-30",
+   "until": "2026-12-14",
+   "title": {
+    "en": "LOW BUDGET AMANDA",
+    "tr": "LOW BUDGET AMANDA"
+   },
+   "tagline": {
+    "en": "Its own paper, characters and stamp. Only 1 in stock.",
+    "tr": "Kendi kâğıdı, karakterleri ve damgası var. Stokta 1 adet."
+   },
+   "items": {
+    "en": [
+     [
+      "Mews house",
+      "x1 (only)"
+     ],
+     [
+      "Other properties",
+      "Loading..."
+     ],
+     [
+      "Budget",
+      "Left the chat"
+     ],
+     [
+      "Indoor shades",
+      "Mandatory"
+     ],
+     [
+      "Clapback",
+      "Same-day"
+     ],
+     [
+      "Unbothered",
+      "100%"
+     ]
+    ],
+    "tr": [
+     [
+      "Ev",
+      "1 adet (tek)"
+     ],
+     [
+      "Diğer evler",
+      "Yükleniyor..."
+     ],
+     [
+      "Bütçe",
+      "Gruptan ayrıldı"
+     ],
+     [
+      "Evde gözlük",
+      "Zorunlu"
+     ],
+     [
+      "Laf sokma",
+      "Kargo bedava"
+     ],
+     [
+      "Umursama",
+      "%0"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#FFE14A",
+    "ink": "#1B0F2E",
+    "accent": "#FF2F92",
+    "art": {
+     "file": "lba_paper.webp",
+     "sha256": "559b951c8416f6709e9083ebb1d39227ef4b7d190245300cbc62bca681d1a68b"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "lba_header.webp",
+     "sha256": "7542f383af2352ac5a19afbe42462441c2c894ef8814710db2ba2dc18d3aee43"
+    },
+    "footer": {
+     "file": "lba_footer.webp",
+     "sha256": "e3efa71ffa4300d190e1251000ca7bc728a2a75ed01a2426737458f79cbec064"
+    }
+   },
+   "stamp": {
+    "file": "lba_stamp.webp",
+    "x": 0.27,
+    "y": 4.12,
+    "scale": 1.15,
+    "rotation": -14,
+    "sha256": "4e52f7f49a78472e0fa1380d6c82624f96c95ca90003c5cc9055ce7cb98a2889"
+   },
+   "words": {
+    "shop": {
+     "en": "THE ONLY MEWS",
+     "tr": "TEK EV EMLAK"
+    },
+    "address": {
+     "en": "No. 1 of 1, Drama Lane, London-ish",
+     "tr": "Drama Sk. No:1 (başka yok)"
+    },
+    "cashier": {
+     "en": "HOUSE NO. 5 (JUDGING)",
+     "tr": "5 NO’LU EV (YARGILIYOR)"
+    },
+    "taxLabel": {
+     "en": "DRAMA TAX (200%)",
+     "tr": "DRAMA VERGİSİ (%200)"
+    },
+    "taxValue": {
+     "en": "INCLUDED",
+     "tr": "DAHİL"
+    },
+    "total": {
+     "en": "LOW BUDGET, HIGH DRAMA",
+     "tr": "BÜTÇE DÜŞÜK, DRAMA YÜKSEK"
+    },
+    "payMethod": {
+     "en": "ATTITUDE",
+     "tr": "TRİP"
+    },
+    "payChange": {
+     "en": "NO REFUNDS",
+     "tr": "İADE YOK"
+    },
+    "vibeType": {
+     "en": "LIVES RENT-FREE",
+     "tr": "AKLINDA KİRASIZ"
+    },
+    "coupon": {
+     "en": "1 FREE SIDE-EYE (NOT VALID AT REUNIONS)",
+     "tr": "1 YAN BAKIŞ BEDAVA (GÜNLERDE GEÇMEZ)"
+    },
+    "fortune": {
+     "en": "One door is enough if you know how to make an entrance.",
+     "tr": "Girişin iyiyse tek kapı da yeter."
+    },
+    "closing": {
+     "en": "THANK YOU, NOW LEAVE MY MEWS",
+     "tr": "TEŞEKKÜRLER, ŞİMDİ EVİMDEN ÇIK"
+    }
+   }
+  }
+ ]
+}
