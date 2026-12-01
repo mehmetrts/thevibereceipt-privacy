@@ -148,6 +148,151 @@
    }
   },
   {
+   "id": "trend_music_verdict",
+   "minApp": 23,
+   "from": "2026-12-01",
+   "until": "2026-12-14",
+   "title": {
+    "en": "MY YEAR, JUDGED",
+    "tr": "YILIN MÜZİK KARNESİ"
+   },
+   "tagline": {
+    "en": "Your whole year in music, on trial.",
+    "tr": "Bütün yılın müziği, duruşmada."
+   },
+   "items": {
+    "en": [
+     [
+      "Sad songs",
+      "4,182"
+     ],
+     [
+      "Same song",
+      "x317"
+     ],
+     [
+      "Guilty pleasure",
+      "Exposed"
+     ],
+     [
+      "Gym playlist",
+      "1 visit"
+     ],
+     [
+      "Ex's songs",
+      "Still #1"
+     ],
+     [
+      "Dignity",
+      "Offline"
+     ]
+    ],
+    "tr": [
+     [
+      "Hüzünlü şarkı",
+      "4.182"
+     ],
+     [
+      "Aynı şarkı",
+      "x317"
+     ],
+     [
+      "Gizli zevk",
+      "İfşa"
+     ],
+     [
+      "Spor listesi",
+      "1 kez"
+     ],
+     [
+      "Eskinin şarkısı",
+      "Hâlâ 1."
+     ],
+     [
+      "Haysiyet",
+      "Çevrimdışı"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#1E1350",
+    "ink": "#FFF3D6",
+    "accent": "#FF5FA2",
+    "art": {
+     "file": "music_paper.webp",
+     "sha256": "cc6d1bb9b33c056cd18f8ea4c01f8950b1a13ad346345ba0e2354877ca0c1e65"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "music_header.webp",
+     "sha256": "4616eefb4afbd054cf9824533964bb1587329f5b7cb198d0fc0c0f7576ab92a9"
+    },
+    "footer": {
+     "file": "music_footer.webp",
+     "sha256": "e12154a0f08397d74276c4ecddb16eb6dcb1ad785a2362a9873fe9fdb4201d4b"
+    }
+   },
+   "stamp": {
+    "file": "music_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -12,
+    "sha256": "37aadf662139fb7508cf839e68a4ea4f01285907ff8213f1d940dfcc34e537a0"
+   },
+   "words": {
+    "shop": {
+     "en": "COURT OF TASTE",
+     "tr": "ZEVK MAHKEMESİ"
+    },
+    "address": {
+     "en": "Case No. 317, Repeat Street",
+     "tr": "Dosya No 317, Nakarat Sk."
+    },
+    "cashier": {
+     "en": "JUDGE BOOMBOX",
+     "tr": "HÂKİM TEYP"
+    },
+    "taxLabel": {
+     "en": "SKIPPED SONGS",
+     "tr": "ATLANAN ŞARKILAR"
+    },
+    "taxValue": {
+     "en": "NO MERCY",
+     "tr": "AFFEDİLMEZ"
+    },
+    "total": {
+     "en": "TOP 1% OF FEELINGS",
+     "tr": "DUYGUDA İLK %1"
+    },
+    "payMethod": {
+     "en": "TEARS",
+     "tr": "GÖZYAŞI"
+    },
+    "payChange": {
+     "en": "ON SHUFFLE",
+     "tr": "KARIŞIK ÇAL"
+    },
+    "vibeType": {
+     "en": "LOUD AND TENDER",
+     "tr": "GÜRÜLTÜLÜ HÜZÜN"
+    },
+    "coupon": {
+     "en": "1 SONG, NO QUESTIONS ASKED",
+     "tr": "1 ŞARKI, SORU SORULMAZ"
+    },
+    "fortune": {
+     "en": "Next year you will call it a phase.",
+     "tr": "Seneye buna dönem diyeceksin."
+    },
+    "closing": {
+     "en": "COURT ADJOURNED, PRESS PLAY",
+     "tr": "DURUŞMA BİTTİ, ÇALA BAS"
+    }
+   }
+  },
+  {
    "id": "trend_turkey_escape",
    "minApp": 23,
    "from": "2026-12-01",
