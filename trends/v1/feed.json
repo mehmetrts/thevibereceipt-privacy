@@ -694,6 +694,60 @@
      "en": "GOBBLE YOU LATER",
      "tr": "GULU GULU, HOŞÇA KALIN"
     }
+   },
+   "motion": {
+    "file": "turkey_escape_motion.json",
+    "sha256": "3436059d58ee678c0320511fb023410f271a9be38be226d49b473c600fa47b23"
+   },
+   "short": {
+    "items": {
+     "en": [
+      [
+       "Top speed",
+       "Waddle"
+      ],
+      [
+       "Lanes used",
+       "All of them"
+      ],
+      [
+       "Turn signal",
+       "Gobble"
+      ],
+      [
+       "Stuffing",
+       "Declined"
+      ]
+     ],
+     "tr": [
+      [
+       "Azami hız",
+       "Paytak"
+      ],
+      [
+       "Şerit",
+       "Hepsi"
+      ],
+      [
+       "Sinyal",
+       "Gulu gulu"
+      ],
+      [
+       "İç pilav",
+       "Reddedildi"
+      ]
+     ]
+    },
+    "closing": {
+     "en": [
+      "GOBBLE",
+      "YOU LATER"
+     ],
+     "tr": [
+      "GULU GULU",
+      "HOŞÇA KALIN"
+     ]
+    }
    }
   },
   {
