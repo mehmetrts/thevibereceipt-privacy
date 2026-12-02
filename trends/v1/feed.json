@@ -492,6 +492,60 @@
      "en": "COURT ADJOURNED, PRESS PLAY",
      "tr": "DURUŞMA BİTTİ, ÇALA BAS"
     }
+   },
+   "motion": {
+    "file": "music_verdict_motion.json",
+    "sha256": "9f9fe35c04da687ef255dac5a19f7523abbc5d938b1461045b8c608507460143"
+   },
+   "short": {
+    "items": {
+     "en": [
+      [
+       "Sad songs",
+       "4,182"
+      ],
+      [
+       "Same song",
+       "x317"
+      ],
+      [
+       "Guilty pleasure",
+       "Exposed"
+      ],
+      [
+       "Ex's songs",
+       "Still #1"
+      ]
+     ],
+     "tr": [
+      [
+       "Hüzünlü şarkı",
+       "4.182"
+      ],
+      [
+       "Aynı şarkı",
+       "x317"
+      ],
+      [
+       "Gizli zevk",
+       "İfşa"
+      ],
+      [
+       "Eskinin şarkısı",
+       "Hâlâ 1."
+      ]
+     ]
+    },
+    "closing": {
+     "en": [
+      "COURT ADJOURNED",
+      "PRESS PLAY"
+     ],
+     "tr": [
+      "DURUŞMA BİTTİ",
+      "ÇALA BAS"
+     ]
+    }
    }
   },
   {
