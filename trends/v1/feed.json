@@ -145,6 +145,60 @@
      "en": "THANK YOU, MIND THE MEWS",
      "tr": "TEŞEKKÜRLER, KAPIYI ÇEKİN"
     }
+   },
+   "motion": {
+    "file": "low_budget_amanda_motion.json",
+    "sha256": "c249a1c5a76d0d9c2f5032548a3c6bb43e215ef108c0c4ab093db96dc4f8a4b6"
+   },
+   "short": {
+    "items": {
+     "en": [
+      [
+       "Mansion",
+       "Belgravia"
+      ],
+      [
+       "Another one",
+       "Chelsea"
+      ],
+      [
+       "The fifth",
+       "Don't ask"
+      ],
+      [
+       "Your mews house",
+       "x1 (only)"
+      ]
+     ],
+     "tr": [
+      [
+       "Malikâne",
+       "Belgravia"
+      ],
+      [
+       "Bir tane daha",
+       "Chelsea"
+      ],
+      [
+       "Beşincisi",
+       "Sorma"
+      ],
+      [
+       "Senin evin",
+       "1 adet (tek)"
+      ]
+     ]
+    },
+    "closing": {
+     "en": [
+      "THANK YOU",
+      "MIND THE MEWS"
+     ],
+     "tr": [
+      "TEŞEKKÜRLER",
+      "KAPIYI ÇEKİN"
+     ]
+    }
    }
   },
   {
