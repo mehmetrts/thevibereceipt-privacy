@@ -896,6 +896,60 @@
      "en": "GET WELL, LIGHTS OUT",
      "tr": "GEÇMİŞ OLSUN, IŞIĞI KAPAT"
     }
+   },
+   "motion": {
+    "file": "kitchen_doctor_motion.json",
+    "sha256": "96fcc0c158b3da42731d1c4bb0f547d6f6b9f211668cb9e0b46161129bc9c537"
+   },
+   "short": {
+    "items": {
+     "en": [
+      [
+       "Lights on",
+       "Panic"
+      ],
+      [
+       "Slipper",
+       "Incoming"
+      ],
+      [
+       "Flu act",
+       "It worked"
+      ],
+      [
+       "Crumb",
+       "Feast"
+      ]
+     ],
+     "tr": [
+      [
+       "Işık yanınca",
+       "Panik"
+      ],
+      [
+       "Terlik",
+       "Yaklaşıyor"
+      ],
+      [
+       "Grip numarası",
+       "Tuttu"
+      ],
+      [
+       "Kırıntı",
+       "Ziyafet"
+      ]
+     ]
+    },
+    "closing": {
+     "en": [
+      "GET WELL",
+      "LIGHTS OUT"
+     ],
+     "tr": [
+      "GEÇMİŞ OLSUN",
+      "IŞIĞI KAPAT"
+     ]
+    }
    }
   },
   {
