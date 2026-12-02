@@ -1095,6 +1095,60 @@
      "en": "PLEASE REFREEZE IN JANUARY",
      "tr": "OCAKTA TEKRAR DONDURUNUZ"
     }
+   },
+   "motion": {
+    "file": "december_defrost_motion.json",
+    "sha256": "1c83d07eef36811374ed26ce4049ec3f70817dc52b7c16911a20a43770cb2065"
+   },
+   "short": {
+    "items": {
+     "en": [
+      [
+       "Defrosting fee",
+       "11 months"
+      ],
+      [
+       "Tree",
+       "Too early"
+      ],
+      [
+       "Glitter",
+       "Forever"
+      ],
+      [
+       "Fairy lights",
+       "1 works"
+      ]
+     ],
+     "tr": [
+      [
+       "Buz çözme",
+       "11 ay"
+      ],
+      [
+       "Ağaç",
+       "Çok erken"
+      ],
+      [
+       "Sim",
+       "Ömürlük"
+      ],
+      [
+       "Işıklar",
+       "1'i yanıyor"
+      ]
+     ]
+    },
+    "closing": {
+     "en": [
+      "PLEASE REFREEZE",
+      "IN JANUARY"
+     ],
+     "tr": [
+      "OCAKTA TEKRAR",
+      "DONDURUNUZ"
+     ]
+    }
    }
   }
  ]
