@@ -202,6 +202,151 @@
    }
   },
   {
+   "id": "trend_box_cat",
+   "minApp": 23,
+   "from": "2026-12-03",
+   "until": "2026-12-09",
+   "title": {
+    "en": "SHIPPED: ONE CAT",
+    "tr": "KUTUDAN KEDİ ÇIKTI"
+   },
+   "tagline": {
+    "en": "Went out as a return. Came back as a legend.",
+    "tr": "Kargoya verildi, 965 km sonra miyavladı."
+   },
+   "items": {
+    "en": [
+     [
+      "Return box",
+      "1, sealed"
+     ],
+     [
+      "Stowaway",
+      "1 cat"
+     ],
+     [
+      "Distance",
+      "600 miles"
+     ],
+     [
+      "Nap in transit",
+      "24 hours"
+     ],
+     [
+      "Packing peanuts",
+      "Judged"
+     ],
+     [
+      "Mood on arrival",
+      "Unbothered"
+     ]
+    ],
+    "tr": [
+     [
+      "İade kutusu",
+      "1 adet"
+     ],
+     [
+      "Kaçak yolcu",
+      "1 kedi"
+     ],
+     [
+      "Yol",
+      "965 km"
+     ],
+     [
+      "Yolda uyku",
+      "24 saat"
+     ],
+     [
+      "Kargo takibi",
+      "Miyav"
+     ],
+     [
+      "Varışta keyif",
+      "Yerinde"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#FBF1E2",
+    "ink": "#2A1708",
+    "accent": "#E8742B",
+    "art": {
+     "file": "boxcat_paper.webp",
+     "sha256": "540bc41a16bfd02d5bf71ec499bab1d3e1a80711d21bd61b264e95796b1aca00"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "boxcat_header.webp",
+     "sha256": "ff564b8451d3bc284b3fedeacfdd11f559ab6593f46618ba3b4ac616cfea4bea"
+    },
+    "footer": {
+     "file": "boxcat_footer.webp",
+     "sha256": "241370614b7b6b95e105dab0f0ff5e1448d8e5185645310a6ddf93150b30f857"
+    }
+   },
+   "stamp": {
+    "file": "boxcat_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": 12,
+    "sha256": "14282ae2d0573d663314a7313572ffcebc75c5c7d15fc24b36b6afc629592cca"
+   },
+   "words": {
+    "shop": {
+     "en": "LITTER BOX LOGISTICS",
+     "tr": "KUTU KEDİ LOJİSTİK"
+    },
+    "address": {
+     "en": "Returns shelf, box no. 1",
+     "tr": "İade rafı, kutu no 1"
+    },
+    "cashier": {
+     "en": "SURPRISED SORTER",
+     "tr": "ŞAŞKIN DEPO GÖREVLİSİ"
+    },
+    "taxLabel": {
+     "en": "PURR TAX",
+     "tr": "MİYAV VERGİSİ"
+    },
+    "taxValue": {
+     "en": "PAID IN PURRS",
+     "tr": "MIRILTIYLA ÖDENDİ"
+    },
+    "total": {
+     "en": "1 CAT, RETURN DENIED",
+     "tr": "1 KEDİ, İADE OLMAZ"
+    },
+    "payMethod": {
+     "en": "TREATS",
+     "tr": "MAMA"
+    },
+    "payChange": {
+     "en": "KEEP THE BOX",
+     "tr": "KUTU BENDE"
+    },
+    "vibeType": {
+     "en": "UNBOTHERED TRAVELER",
+     "tr": "KAYITSIZ GEZGİN"
+    },
+    "coupon": {
+     "en": "1 FREE RIDE HOME, BACK SEAT, NO BOX",
+     "tr": "EVE 1 BEDAVA YOLCULUK, KUTUSUZ"
+    },
+    "fortune": {
+     "en": "Every box is a door. Peek first.",
+     "tr": "Kapatmadan say: bir, iki, kedi."
+    },
+    "closing": {
+     "en": "CHECK THE BOX, THEN TAPE",
+     "tr": "BANTLAMADAN ÖNCE BİR BAK"
+    }
+   }
+  },
+  {
    "id": "trend_ilk_kar",
    "minApp": 23,
    "from": "2026-12-02",
