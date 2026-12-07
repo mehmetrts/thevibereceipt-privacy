@@ -3,6 +3,154 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_lawn_buck",
+   "minApp": 23,
+   "regions": [
+    "US"
+   ],
+   "from": "2026-12-07",
+   "until": "2026-12-14",
+   "title": {
+    "en": "LAWN SHOWDOWN",
+    "tr": "BAHÇE DÜELLOSU"
+   },
+   "tagline": {
+    "en": "He won the fight. The other side was a lawn ornament.",
+    "tr": "Kavgayı kazandı. Rakip zaten prize takılıydı."
+   },
+   "items": {
+    "en": [
+     [
+      "Light-up rivals",
+      "2, flat"
+     ],
+     [
+      "Real buck",
+      "1, offended"
+     ],
+     [
+      "Rival's comeback",
+      "None"
+     ],
+     [
+      "Snowman witness",
+      "Saw nothing"
+     ],
+     [
+      "Bulbs lost",
+      "Several"
+     ],
+     [
+      "Winner's ego",
+      "Antler-sized"
+     ]
+    ],
+    "tr": [
+     [
+      "Işıklı süs geyiği",
+      "2 devrik"
+     ],
+     [
+      "Gerçek geyik",
+      "1 alıngan"
+     ],
+     [
+      "Rakibin cevabı",
+      "Yok"
+     ],
+     [
+      "Kardan adam şahit",
+      "Görmedim"
+     ],
+     [
+      "Giden ampul",
+      "Epey"
+     ],
+     [
+      "Galibin egosu",
+      "Boynuz boyu"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#EFF5FF",
+    "ink": "#12203F",
+    "accent": "#E2483D",
+    "art": {
+     "file": "lawnbuck_paper.webp",
+     "sha256": "dee7b06fa222b2465f6fc1bb6651dc78c8a74881515fb5fa43e5312751ef7cb3"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "lawnbuck_header.webp",
+     "sha256": "6bc6deda67fc955aacb1e6262710b4edcb9781effa696ab9d9b3710de823d8a4"
+    },
+    "footer": {
+     "file": "lawnbuck_footer.webp",
+     "sha256": "eeb2578161b892cab94e0f1cccb8e9b99741e1a8aecd91a9600c283a9816b2a3"
+    }
+   },
+   "stamp": {
+    "file": "lawnbuck_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -11,
+    "sha256": "6adb4197ac8bfdd75e277cdcc86aa8c3fdcfcadeaa011ffd6f55d54e313428f0"
+   },
+   "words": {
+    "shop": {
+     "en": "FRONT YARD ARENA",
+     "tr": "ÖN BAHÇE ARENASI"
+    },
+    "address": {
+     "en": "Front lawn, by the outlet",
+     "tr": "Ön bahçe, priz yanı"
+    },
+    "cashier": {
+     "en": "NERVOUS SNOWMAN",
+     "tr": "TEDİRGİN KARDAN ADAM"
+    },
+    "taxLabel": {
+     "en": "ANTLER TAX",
+     "tr": "BOYNUZ VERGİSİ"
+    },
+    "taxValue": {
+     "en": "2 BULBS",
+     "tr": "2 AMPUL"
+    },
+    "total": {
+     "en": "1 REAL BEATS 2 FAKE",
+     "tr": "1 GERÇEK, 2 SAHTE"
+    },
+    "payMethod": {
+     "en": "PRIDE",
+     "tr": "GURUR"
+    },
+    "payChange": {
+     "en": "NO REMATCH",
+     "tr": "RÖVANŞ YOK"
+    },
+    "vibeType": {
+     "en": "UNBEATEN VS DECOR",
+     "tr": "SÜSE KARŞI YENİLMEZ"
+    },
+    "coupon": {
+     "en": "1 REMATCH, NO EXTENSION CORD",
+     "tr": "1 RÖVANŞ HAKKI, UZATMA KABLOSU HARİÇ"
+    },
+    "fortune": {
+     "en": "Check who you argue with. It may be plugged in.",
+     "tr": "Kavgadan önce bak: karşındaki prize takılı olabilir."
+    },
+    "closing": {
+     "en": "UNPLUG THE DRAMA",
+     "tr": "FİŞİ ÇEK, KAVGA BİTSİN"
+    }
+   }
+  },
+  {
    "id": "trend_low_budget_amanda",
    "minApp": 23,
    "from": "2026-11-30",
