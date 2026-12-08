@@ -28,9 +28,10 @@
   ul { margin: 6px 0 0 20px; }
   li { margin-top: 8px; padding-left: 2px; }
   a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; word-break: break-word; }
-  .glance .label { font-weight: 700; letter-spacing: .12em; font-size: 13px; text-transform: none; margin: 0 0 6px; }
-  .row { display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; font-size: 15px; }
-  .row b { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 13.5px; text-align: right; }
+  .glance h2 { margin-bottom: 2px; }
+  .row { padding-top: 12px; }
+  .row .k { display: block; font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 13px; color: var(--muted); }
+  .row .v { display: block; font-size: 16px; font-weight: 600; }
   .end { text-align: center; margin-top: 0; }
   @media (max-width: 480px) { .paper { padding: 40px 20px 36px; } h1 { font-size: 29px; } }
 </style>
@@ -49,95 +50,103 @@
 </header>
 <hr class="strong">
 <div class="glance">
-<p class="mono label">At a glance</p>
-<div class="row"><span>Photos and receipts</span><b>Stay on your phone</b></div>
-<div class="row"><span>Account</span><b>None, no sign-up</b></div>
-<div class="row"><span>Ads</span><b>Google AdMob</b></div>
-<div class="row"><span>Your messages</span><b>Only if you send one</b></div>
-<div class="row"><span>Contact</span><b><a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></b></div>
+<h2>At a glance</h2>
+<div class="row"><span class="k">Photos and receipts</span><span class="v">Stay on your phone; we never see them</span></div>
+<div class="row"><span class="k">Account</span><span class="v">None, no sign-up needed</span></div>
+<div class="row"><span class="k">Ads</span><span class="v">Shown by Google AdMob</span></div>
+<div class="row"><span class="k">Messages to us</span><span class="v">Only if you write to us</span></div>
+<div class="row"><span class="k">Contact</span><span class="v"><a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></span></div>
 </div>
 <section>
 <h2>1. In short</h2>
-<p>The Vibe Receipt is a free app for designing playful receipts. There is no sign-up and no account. Your receipts and photos stay on your phone, and we run no servers that collect them.</p>
-<p>Apart from what you share yourself and your phone's own Android backup (section 3), only three things ever leave your phone: the ad data Google collects (section 5), the download of new receipts (section 4) and a message you choose to send us (section 8).</p>
+<p>The Vibe Receipt is a free app for designing playful receipts. You don't need to sign up or create an account. Your receipts and photos stay on your phone, and we run no servers that collect them.</p>
+<p>On its own, the app goes online for only two things: ads and downloading new receipts. Apart from that, something leaves your phone only when you share a receipt or write to us. If Android backup is on, some of your settings and counters are also backed up to your Google account. The details are below.</p>
 </section>
 <section>
-<h2>2. Camera and photos</h2>
+<h2>2. Photos and sharing</h2>
 <ul>
-<li>The camera is used only when you take a photo in the app, and the app asks for permission at that moment.</li>
-<li>Photos from your gallery come through Android's photo picker, so the app sees only the photos you pick.</li>
-<li>Photos are processed on your phone, including the colors read from an outfit photo. The app never uploads a photo.</li>
-<li>A receipt or photo leaves your phone only when you share it, to the app you choose.</li>
-<li>Saving to your gallery needs no permission on Android 10 and later; on Android 9 and older it uses the storage permission.</li>
+<li>The camera is used only while you take a photo in the app, and permission is asked for at that moment.</li>
+<li>When you pick a photo from your gallery, Android's photo picker opens, so the app sees only the photo you pick.</li>
+<li>Photos are processed on your phone, including reading the colors of an outfit photo. The app never uploads a photo.</li>
+<li>A receipt or photo leaves your phone only when you share it, and only to the app you choose.</li>
+<li>The share text and the QR code on a receipt can contain the app's Google Play link. The link only says which receipt design it came from; it carries nothing about you.</li>
+<li>Saving to your gallery needs no permission on Android 10 and later; on Android 9 and older the app asks for the storage permission.</li>
 </ul>
 </section>
 <section>
 <h2>3. What stays on your phone</h2>
-<p>Your receipts, saved receipt history, photos, stamps, favorites, recent templates, shop name and address, and settings are stored only on your phone. We cannot see them.</p>
-<p>If Android backup is on, your phone backs up your settings (including your shop name and address), the list of Premium receipts you have opened and your receipt count, so they come back on a new phone. Google keeps that backup under your Google account; we cannot see it. Receipts and photos are not part of it.</p>
-<p>Clearing the app's data or uninstalling the app deletes all of it.</p>
+<p>Your receipts, receipt history, photos, stamps, favorites, recent templates, shop details (name and address) and settings are stored on your phone. We cannot see them.</p>
+<p>If Android backup is on, your phone backs up part of this to your Google account: your settings (including your shop details, favorites and recent templates), the list of Premium receipts you have opened, your receipt count and your Vibe Points. That way they come back on a new phone. Google keeps this backup in your account; we cannot see it. Receipts, receipt history, stamps and photos are not backed up.</p>
+<p>Clearing the app's data or uninstalling the app deletes all of this from your phone.</p>
 </section>
 <section>
 <h2>4. Trend and Premium receipts</h2>
-<p>To bring new receipts without an app update, the app downloads public files and pictures from GitHub Pages (github.io): when you open the app or the template list and, if new receipt alerts are on, a few times a day in the background. Premium receipts come from the same place as encrypted files that the app opens on your phone.</p>
-<p>These downloads carry no receipt, photo, account or advertising ID. As with any download, GitHub sees your IP address; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub Privacy Statement</a>. Which Premium receipts you have opened stays on your phone.</p>
+<p>So that new receipts arrive without an app update, the app downloads public files and pictures from GitHub Pages (github.io): when you open the app, the template list or a Premium receipt, and, if notifications are on, in the background. Premium receipts come from the same place as encrypted files and are opened on your phone.</p>
+<p>These downloads carry no receipt, photo, account details or advertising ID. As with any download, GitHub sees your IP address; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub Privacy Statement</a>.</p>
+<p>The app itself chooses which receipts to show you, using your phone's region setting; this is never sent anywhere. We cannot see which Premium receipts you open either.</p>
 </section>
 <section>
 <h2>5. Ads</h2>
-<p>The app is free and shows ads through Google AdMob. To show and measure ads and to prevent fraud, Google's ad software collects the following and shares it with Google:</p>
+<p>The app is free and shows ads through Google AdMob: a full-screen ad before some shares, and a rewarded ad you can choose to watch to open a Premium receipt.</p>
+<p>To show and measure ads and to prevent fraud, Google's ad software collects the following and sends it to Google:</p>
 <ul>
 <li>your IP address, which may be used to estimate your approximate location</li>
 <li>the Android advertising ID and the app set ID</li>
-<li>how you interact with the app and ads, such as app opens, taps and ad views</li>
+<li>how you use the app and the ads, such as app opens, taps and ad views</li>
 <li>diagnostics, such as crash logs and performance data</li>
 </ul>
-<p>This data is encrypted in transit. Google handles it under the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>. A Premium receipt opens after you choose to watch a rewarded ad, and that ad is requested only then.</p>
+<p>This data is encrypted in transit, and Google handles it under the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>. A rewarded ad is requested only when you choose to watch one; Premium receipts you get as a gift open without an ad.</p>
 </section>
 <section>
 <h2>6. Your ad choices</h2>
-<p>In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent with Google's consent form before personalized ads are shown. You can change your choice at any time in Settings → Ad privacy choices (the row appears where this choice applies). Everywhere, you can reset or delete your advertising ID in Android settings (Privacy → Ads).</p>
+<p>Where the law requires it (for example in the European Economic Area, the United Kingdom and Switzerland), the app asks for your consent with Google's consent form before showing personalized ads. You can change your choice at any time in Settings → Ad privacy choices; this row appears only where such a choice is offered.</p>
+<p>Everywhere, you can reset or delete your advertising ID in Android settings (on most phones, Privacy → Ads).</p>
 </section>
 <section>
 <h2>7. Notifications</h2>
-<p>If you allow notifications, the app can show a daily reminder at the time you pick; it is off on a new install. The reminder is scheduled on your phone and sends nothing.</p>
-<p>A separate switch tells you when new trend or Premium receipts arrive: at most once a day and never at night. While it is on, the app checks the public file from section 4 a few times a day, only when the phone is online and the battery is not low. You can turn both off in the app's settings or in Android settings.</p>
+<p>The app has two notification switches, and both are off on a new install.</p>
+<ul>
+<li>Daily reminder: reminds you to make a receipt at the time you pick. It is scheduled on your phone.</li>
+<li>New receipt alerts: tells you when new trend or Premium receipts arrive. At most three times a week, and only between 10:00 and 22:00 or at your reminder time.</li>
+</ul>
+<p>Together they show at most one notification a day. While either is on, the app checks the files from the Trend and Premium receipts section in the background to see if there are new receipts: once a day for the reminder, a few times a day for new receipt alerts. Notifications send nothing else anywhere. You can turn both off in the app's settings or in Android settings.</p>
 </section>
 <section>
-<h2>8. Ideas &amp; Feedback (version 1.8.7 and later)</h2>
-<p>You can write to us from Settings → Ideas &amp; Feedback. Nothing is sent until you press Send. Then the app sends:</p>
+<h2>8. Ideas &amp; Feedback</h2>
+<p>If the app shows Settings → Ideas &amp; Feedback, you can write to us there. Nothing is sent until you press Send. Then the app sends:</p>
 <ul>
 <li>your message and the type you picked (Idea, Receipt idea, Bug or Thanks)</li>
 <li>your e-mail address, only if you typed one for a reply</li>
 <li>the app version, the Android version and the app's language</li>
 </ul>
 <p>Nothing else is sent: no name, device ID, location, photos or receipts.</p>
-<p>The message travels over an encrypted connection (HTTPS) to a small Google Apps Script relay that we run, which e-mails it to our team's Gmail inbox. The relay does not store messages; it only counts how many arrived today. The messages are kept in our inbox, on Google's servers, until we no longer need them or you ask us to delete them.</p>
-<p>We use messages only to answer you and to improve the app. We never sell them, use them for ads or share them with anyone else. If you gave an e-mail address, we use it only to reply to you.</p>
+<p>The message travels over an encrypted connection (HTTPS) to a small Google Apps Script relay that we run, which e-mails it to our team's Gmail inbox. The relay does not store messages; it only counts how many arrived that day. The messages are kept in our inbox, on Google's servers, until we no longer need them or you ask us to delete them.</p>
+<p>We use messages only to answer you and to improve the app. We never sell them, use them for ads or share them with anyone. We use your e-mail address only to reply to you.</p>
 <p>To have a message and your e-mail address deleted, write to <a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a> and tell us roughly when you sent it. We will delete them.</p>
 </section>
 <section>
 <h2>9. Children</h2>
-<p>The app is not meant for children under 13, and we do not knowingly collect information from children. If you think a child has sent us a message, write to us and we will delete it.</p>
+<p>The app is not meant for children under 13, and we do not knowingly collect information from children. If you think a child has written to us, let us know and we will delete the message.</p>
 </section>
 <section>
 <h2>10. Your rights</h2>
 <ul>
-<li>See everything the app stores on your phone, and delete it by clearing the app's data or uninstalling the app.</li>
+<li>Delete your receipts, photos and settings from your phone at any time by clearing the app's data or uninstalling the app.</li>
 <li>Ask us what we hold from your messages, and have it deleted.</li>
-<li>Change your ad consent and reset your advertising ID (section 6).</li>
-<li>Turn notifications off at any time.</li>
+<li>Change your ad consent and reset your advertising ID.</li>
+<li>Turn off notifications and Android backup at any time.</li>
 </ul>
 </section>
 <section>
 <h2>11. Changes</h2>
-<p>If the app starts to handle data in a new way, we update this policy on the same day and change the date at the top. The current version is always in the app and on <a href="https://mehmetrts.github.io/thevibereceipt-privacy/privacy-policy.html" rel="noopener" target="_blank">our website</a>.</p>
+<p>If the app starts to use data in a new way, we update this policy the same day and change the date at the top. The current version is always in the app and on <a href="https://mehmetrts.github.io/thevibereceipt-privacy/privacy-policy.html" rel="noopener" target="_blank">our website</a>.</p>
 </section>
 <section>
 <h2>12. Contact</h2>
 <p>Questions, or a request to delete your data: <a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></p>
 </section>
 <hr class="strong">
-<p class="mono muted end">* * *&nbsp; Thanks for reading &nbsp;* * *</p>
+<p class="mono muted end">*&nbsp;&nbsp;Thanks for reading&nbsp;&nbsp;*</p>
 </article>
 <article id="content-tr" lang="tr" hidden>
 <header>
@@ -147,95 +156,103 @@
 </header>
 <hr class="strong">
 <div class="glance">
-<p class="mono label">Kısaca</p>
-<div class="row"><span>Fotoğraflar ve fişler</span><b>Telefonunda kalır</b></div>
-<div class="row"><span>Hesap</span><b>Yok, üyelik yok</b></div>
-<div class="row"><span>Reklamlar</span><b>Google AdMob</b></div>
-<div class="row"><span>Mesajların</span><b>Yalnızca gönderirsen</b></div>
-<div class="row"><span>İletişim</span><b><a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></b></div>
+<h2>Bir bakışta</h2>
+<div class="row"><span class="k">Fotoğraflar ve fişler</span><span class="v">Telefonunda kalır, biz göremeyiz</span></div>
+<div class="row"><span class="k">Hesap</span><span class="v">Yok, üye olman gerekmez</span></div>
+<div class="row"><span class="k">Reklamlar</span><span class="v">Google AdMob gösterir</span></div>
+<div class="row"><span class="k">Bize mesaj</span><span class="v">Yalnızca sen yazarsan gelir</span></div>
+<div class="row"><span class="k">İletişim</span><span class="v"><a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></span></div>
 </div>
 <section>
 <h2>1. Kısaca</h2>
-<p>The Vibe Receipt, eğlenceli fişler tasarladığın ücretsiz bir uygulama. Üyelik de hesap da yok. Fişlerin ve fotoğrafların telefonunda kalır; bunları toplayan bir sunucumuz yok.</p>
-<p>Kendi paylaştıkların ve telefonunun Android yedeği (3. bölüm) dışında telefonundan yalnızca üç şey çıkar: Google'ın topladığı reklam verileri (5. bölüm), yeni fişlerin indirilmesi (4. bölüm) ve bize kendi isteğinle yazdığın mesaj (8. bölüm).</p>
+<p>The Vibe Receipt, eğlenceli fişler tasarladığın ücretsiz bir uygulama. Üye olman ya da hesap açman gerekmez. Fişlerin ve fotoğrafların telefonunda kalır; bunları toplayan bir sunucumuz yok.</p>
+<p>Uygulama internete kendiliğinden yalnızca iki iş için bağlanır: reklamlar ve yeni fişlerin indirilmesi. Bunun dışında telefonundan bir şey yalnızca sen bir fişi paylaştığında ya da bize yazdığında çıkar. Android yedeği açıksa bazı ayarların ve sayaçların da Google hesabına yedeklenir. Ayrıntılar aşağıda.</p>
 </section>
 <section>
-<h2>2. Kamera ve fotoğraflar</h2>
+<h2>2. Fotoğraflar ve paylaşım</h2>
 <ul>
-<li>Kamera yalnızca uygulamada fotoğraf çektiğinde kullanılır; izin de o an istenir.</li>
-<li>Galeriden fotoğraflar Android'in fotoğraf seçicisiyle gelir, yani uygulama yalnızca senin seçtiğin fotoğrafı görür.</li>
-<li>Fotoğraflar telefonunda işlenir; kombin fotoğrafından renklerin okunması da buna dahil. Uygulama hiçbir fotoğrafı internete yüklemez.</li>
-<li>Bir fiş ya da fotoğraf, yalnızca sen paylaştığında ve seçtiğin uygulamaya gider.</li>
-<li>Galeriye kaydetmek Android 10 ve sonrasında izin istemez; Android 9 ve öncesinde depolama izni kullanılır.</li>
+<li>Kamera yalnızca uygulamada fotoğraf çekerken kullanılır; izin de o an istenir.</li>
+<li>Galeriden fotoğraf seçerken Android'in fotoğraf seçicisi açılır; uygulama yalnızca seçtiğin fotoğrafı görür.</li>
+<li>Fotoğraflar telefonunda işlenir; kombin fotoğrafından renk okumak da buna dahil. Uygulama hiçbir fotoğrafı internete yüklemez.</li>
+<li>Fişin ya da fotoğrafın yalnızca sen paylaştığında ve yalnızca seçtiğin uygulamaya gider.</li>
+<li>Paylaşım metninde ve fişteki QR kodda uygulamanın Google Play bağlantısı bulunabilir. Bu bağlantı yalnızca hangi fiş tasarımından geldiğini söyler; senin hakkında bilgi taşımaz.</li>
+<li>Galeriye kaydetmek Android 10 ve sonrasında izin istemez; Android 9 ve öncesinde depolama izni istenir.</li>
 </ul>
 </section>
 <section>
 <h2>3. Telefonunda kalanlar</h2>
-<p>Fişlerin, kayıtlı fiş geçmişin, fotoğrafların, mühürlerin, favorilerin, son kullandığın şablonlar, dükkân adın ve adresin ve ayarların yalnızca telefonunda saklanır. Biz bunları göremeyiz.</p>
-<p>Android yedeklemesi açıksa telefonun ayarlarını (dükkân adın ve adresin dahil), açtığın Premium fişlerin listesini ve fiş sayını yedekler; böylece yeni telefonda geri gelirler. Bu yedeği Google, Google hesabının altında tutar; biz göremeyiz. Fişler ve fotoğraflar yedeğe girmez.</p>
-<p>Uygulamanın verilerini temizlersen ya da uygulamayı kaldırırsan hepsi silinir.</p>
+<p>Fişlerin, fiş geçmişin, fotoğrafların, mühürlerin, favorilerin, son kullandığın şablonlar, dükkân bilgilerin (ad ve adres) ve ayarların telefonunda saklanır. Biz bunları göremeyiz.</p>
+<p>Android yedeği açıksa telefonun bunların bir kısmını Google hesabına yedekler: ayarlarını (dükkân bilgilerin, favorilerin ve son şablonların dahil), açtığın Premium fişlerin listesini, fiş sayacını ve Vibe Puanını. Böylece yeni telefonda geri gelirler. Bu yedeği Google senin hesabında tutar; biz göremeyiz. Fişler, fiş geçmişi, mühürler ve fotoğraflar yedeğe girmez.</p>
+<p>Uygulamanın verilerini temizlersen ya da uygulamayı kaldırırsan bunların hepsi telefonundan silinir.</p>
 </section>
 <section>
 <h2>4. Gündem ve Premium fişler</h2>
-<p>Yeni fişleri güncelleme beklemeden getirebilmek için uygulama, GitHub Pages'ten (github.io) herkese açık dosyalar ve çizimler indirir: uygulamayı ya da şablon listesini açtığında, yeni fiş bildirimi açıksa günde birkaç kez de arka planda. Premium fişler aynı yerden şifreli dosyalar olarak gelir ve uygulama onları telefonunda açar.</p>
-<p>Bu indirmelerde fiş, fotoğraf, hesap ya da reklam kimliği gönderilmez. Her indirmede olduğu gibi GitHub IP adresini görür; bkz. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub Gizlilik Bildirimi</a>. Hangi Premium fişleri açtığın telefonunda kalır.</p>
+<p>Yeni fişler güncelleme beklemeden gelsin diye uygulama, GitHub Pages'ten (github.io) herkese açık dosyalar ve çizimler indirir: uygulamayı, şablon listesini ya da bir Premium fişi açtığında; bildirimler açıksa arka planda da. Premium fişler aynı yerden şifreli dosyalar olarak gelir ve telefonunda açılır.</p>
+<p>Bu indirmelerde fiş, fotoğraf, hesap bilgisi ya da reklam kimliği gönderilmez. Her indirmede olduğu gibi GitHub IP adresini görür; bkz. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub Gizlilik Bildirimi</a>.</p>
+<p>Sana hangi fişlerin gösterileceğini uygulama, telefonunun bölge ayarına bakarak kendisi seçer; bu bilgi hiçbir yere gönderilmez. Hangi Premium fişleri açtığını da biz göremeyiz.</p>
 </section>
 <section>
 <h2>5. Reklamlar</h2>
-<p>Uygulama ücretsiz ve reklamlarını Google AdMob ile gösteriyor. Reklamları göstermek, ölçmek ve sahtekârlığı önlemek için Google'ın reklam yazılımı şunları toplayıp Google'a iletir:</p>
+<p>Uygulama ücretsiz ve Google AdMob ile reklam gösteriyor: bazı paylaşımlardan önce tam ekran bir reklam, bir de Premium fiş açmak için izlemeyi seçtiğin ödüllü reklam.</p>
+<p>Reklamları göstermek, ölçmek ve dolandırıcılığı önlemek için Google'ın reklam yazılımı şunları toplayıp Google'a gönderir:</p>
 <ul>
 <li>IP adresin; yaklaşık konumunu tahmin etmek için kullanılabilir</li>
 <li>Android reklam kimliği ve uygulama grubu kimliği (app set ID)</li>
-<li>uygulamayla ve reklamlarla etkileşimin: uygulamayı açma, dokunma, reklam görüntüleme gibi</li>
-<li>teşhis bilgileri: çökme kayıtları ve performans verileri gibi</li>
+<li>uygulamayı ve reklamları nasıl kullandığın: uygulamayı açma, dokunma, reklam görüntüleme gibi</li>
+<li>tanılama bilgileri: çökme kayıtları ve performans verileri gibi</li>
 </ul>
-<p>Bu veriler aktarılırken şifrelenir. Google onları <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Gizlilik Politikası</a> kapsamında işler. Premium bir fiş, ödüllü reklam izlemeyi seçtiğinde açılır; o reklam da yalnızca o an istenir.</p>
+<p>Bu veriler aktarılırken şifrelenir; Google onları <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Gizlilik Politikası</a> kapsamında işler. Ödüllü reklam yalnızca sen izlemeyi seçtiğinde istenir; hediye olarak kazandığın Premium fişler reklamsız açılır.</p>
 </section>
 <section>
 <h2>6. Reklam tercihlerin</h2>
-<p>Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta ya da İsviçre'deysen uygulama, kişiselleştirilmiş reklam göstermeden önce Google'ın onay formuyla iznini sorar. Kararını istediğin zaman Ayarlar → Reklam gizlilik seçenekleri'nden değiştirebilirsin (bu satır yalnızca bu seçimin geçerli olduğu yerlerde görünür). Her yerde reklam kimliğini Android ayarlarından (Gizlilik → Reklamlar) sıfırlayabilir ya da silebilirsin.</p>
+<p>Yasanın gerektirdiği yerlerde (örneğin Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de) uygulama, kişiselleştirilmiş reklam göstermeden önce Google'ın onay formuyla iznini ister. Kararını istediğin zaman Ayarlar → Reklam gizlilik seçenekleri satırından değiştirebilirsin; bu satır yalnızca böyle bir seçimin sunulduğu yerlerde görünür.</p>
+<p>Reklam kimliğini her yerde Android ayarlarından (çoğu telefonda Gizlilik → Reklamlar) sıfırlayabilir ya da silebilirsin.</p>
 </section>
 <section>
 <h2>7. Bildirimler</h2>
-<p>Bildirimlere izin verirsen uygulama, seçtiğin saatte günlük bir hatırlatma gösterebilir; yeni kurulumda bu kapalıdır. Hatırlatma telefonunda planlanır ve hiçbir yere bir şey göndermez.</p>
-<p>Ayrı bir anahtar, yeni gündem ya da Premium fişler geldiğinde haber verir: günde en çok bir kez, gece asla. Bu anahtar açıkken uygulama 4. bölümdeki herkese açık dosyaya günde birkaç kez bakar; yalnızca telefon internete bağlıyken ve pil azalmamışken. İkisini de uygulama ayarlarından ya da Android ayarlarından kapatabilirsin.</p>
+<p>Uygulamada iki bildirim anahtarı var; yeni kurulumda ikisi de kapalıdır.</p>
+<ul>
+<li>Günlük hatırlatma: seçtiğin saatte sana fiş yapmayı hatırlatır. Telefonunda planlanır.</li>
+<li>Yeni fiş bildirimleri: yeni gündem ya da Premium fişler geldiğinde haber verir. Haftada en çok üç kez gelir; yalnızca 10.00 ile 22.00 arasında ya da hatırlatma saatinde.</li>
+</ul>
+<p>İkisi birlikte günde en çok bir bildirim gösterir. Biri açıkken uygulama, yeni fiş var mı diye arka planda Gündem ve Premium fişler bölümündeki dosyalara bakar: hatırlatma için günde bir, yeni fiş bildirimleri için günde birkaç kez. Bildirimler bunun dışında hiçbir yere bir şey göndermez. İkisini de uygulamanın ya da Android'in ayarlarından kapatabilirsin.</p>
 </section>
 <section>
-<h2>8. Öneri ve Görüş (1.8.7 ve sonrası)</h2>
-<p>Bize Ayarlar → Öneri ve Görüş'ten yazabilirsin. Gönder'e basana kadar hiçbir şey gitmez. Bastığında şunlar gönderilir:</p>
+<h2>8. Öneri ve Görüş</h2>
+<p>Uygulamanın Ayarlar ekranında Öneri ve Görüş satırı varsa bize oradan yazabilirsin. Gönder'e basmadan hiçbir şey gitmez. Bastığında şunlar gönderilir:</p>
 <ul>
 <li>mesajın ve seçtiğin tür (Öneri, Fiş fikri, Hata ya da Teşekkür)</li>
 <li>e-posta adresin, yalnızca cevap için yazdıysan</li>
 <li>uygulama sürümü, Android sürümü ve uygulamanın dili</li>
 </ul>
-<p>Bunların dışında hiçbir şey gitmez: adın, cihaz kimliğin, konumun, fotoğrafların ya da fişlerin gönderilmez.</p>
-<p>Mesaj şifreli bir bağlantıyla (HTTPS) bizim kurduğumuz küçük bir Google Apps Script aktarıcısına gider; aktarıcı da onu e-postayla ekibimizin Gmail kutusuna iletir. Aktarıcı mesajları saklamaz, yalnızca o gün kaç mesaj geldiğini sayar. Mesajlar, işimiz bitene ya da sen silinmesini isteyene kadar Gmail kutumuzda, Google'ın sunucularında durur.</p>
-<p>Mesajları yalnızca sana cevap vermek ve uygulamayı iyileştirmek için kullanırız. Satmayız, reklam için kullanmayız, kimseyle paylaşmayız. E-posta adresini yazdıysan onu yalnızca sana cevap vermek için kullanırız.</p>
-<p>Bir mesajının ve e-posta adresinin silinmesini istersen <a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a> adresine yaz, mesajı aşağı yukarı ne zaman gönderdiğini söyle; sileriz.</p>
+<p>Başka hiçbir şey gitmez: adın, cihaz kimliğin, konumun, fotoğrafların ya da fişlerin gönderilmez.</p>
+<p>Mesaj şifreli bir bağlantıyla (HTTPS) bizim kurduğumuz küçük bir Google Apps Script aktarıcısına gider; aktarıcı da onu e-postayla ekibimizin Gmail kutusuna iletir. Aktarıcı mesajları saklamaz, yalnızca o gün kaç mesaj geldiğini sayar. Mesajlar, işimiz bitene ya da sen silinmesini isteyene kadar Gmail kutumuzda, yani Google'ın sunucularında durur.</p>
+<p>Mesajları yalnızca sana cevap vermek ve uygulamayı geliştirmek için kullanırız. Satmayız, reklam için kullanmayız, kimseyle paylaşmayız. E-posta adresini yalnızca sana cevap yazmak için kullanırız.</p>
+<p>Bir mesajının ve e-posta adresinin silinmesini istersen <a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a> adresine yaz ve mesajı aşağı yukarı ne zaman gönderdiğini söyle; sileriz.</p>
 </section>
 <section>
 <h2>9. Çocuklar</h2>
-<p>Uygulama 13 yaşından küçük çocuklar için değildir ve çocuklardan bilerek bilgi toplamayız. Bir çocuğun bize mesaj gönderdiğini düşünüyorsan bize yaz, sileriz.</p>
+<p>Uygulama 13 yaşından küçük çocuklar için değildir ve çocuklardan bilerek bilgi toplamayız. Bir çocuğun bize yazdığını düşünüyorsan haber ver; mesajı sileriz.</p>
 </section>
 <section>
 <h2>10. Hakların</h2>
 <ul>
-<li>Uygulamanın telefonunda sakladığı her şeyi görebilir, uygulama verilerini temizleyerek ya da uygulamayı kaldırarak silebilirsin.</li>
-<li>Mesajlarından elimizde ne olduğunu sorabilir ve silinmesini isteyebilirsin.</li>
-<li>Reklam onayını değiştirebilir, reklam kimliğini sıfırlayabilirsin (6. bölüm).</li>
-<li>Bildirimleri istediğin zaman kapatabilirsin.</li>
+<li>Telefonundaki fişlerini, fotoğraflarını ve ayarlarını, uygulama verilerini temizleyerek ya da uygulamayı kaldırarak istediğin zaman silebilirsin.</li>
+<li>Bize yazdıklarından elimizde ne olduğunu sorabilir ve silinmesini isteyebilirsin.</li>
+<li>Reklam onayını değiştirebilir, reklam kimliğini sıfırlayabilirsin.</li>
+<li>Bildirimleri ve Android yedeğini istediğin zaman kapatabilirsin.</li>
 </ul>
 </section>
 <section>
 <h2>11. Değişiklikler</h2>
-<p>Uygulama veriyi yeni bir şekilde kullanmaya başlarsa bu metni aynı gün güncelleriz ve en üstteki tarihi değiştiririz. Güncel metin her zaman uygulamada ve <a href="https://mehmetrts.github.io/thevibereceipt-privacy/privacy-policy.html" rel="noopener" target="_blank">web sayfamızda</a> durur.</p>
+<p>Uygulama veriyi yeni bir şekilde kullanmaya başlarsa bu metni aynı gün güncelleriz ve en üstteki tarihi değiştiririz. Metnin güncel hâli her zaman uygulamada ve <a href="https://mehmetrts.github.io/thevibereceipt-privacy/privacy-policy.html" rel="noopener" target="_blank">web sayfamızda</a> bulunur.</p>
 </section>
 <section>
 <h2>12. Bize ulaş</h2>
-<p>Soruların ya da veri silme isteğin için: <a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></p>
+<p>Soruların ya da veri silme isteklerin için: <a href="mailto:tonestoryapp@gmail.com">tonestoryapp@gmail.com</a></p>
 </section>
 <hr class="strong">
-<p class="mono muted end">* * *&nbsp; Okuduğun için teşekkürler &nbsp;* * *</p>
+<p class="mono muted end">*&nbsp;&nbsp;Okuduğun için teşekkürler&nbsp;&nbsp;*</p>
 </article>
 </main>
 <script>
