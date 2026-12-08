@@ -3,6 +3,154 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_otter_job",
+   "minApp": 23,
+   "regions": [
+    "US"
+   ],
+   "from": "2026-12-08",
+   "until": "2026-12-15",
+   "title": {
+    "en": "OTTER GOT A JOB",
+    "tr": "SU SAMURU İŞE GİRDİ"
+   },
+   "tagline": {
+    "en": "Got lost at an airport. Left with a full résumé.",
+    "tr": "Havalimanında kayboldu, dolu bir CV ile döndü."
+   },
+   "items": {
+    "en": [
+     [
+      "Job interview",
+      "Skipped"
+     ],
+     [
+      "Forklift license",
+      "Day one"
+     ],
+     [
+      "Tower visit",
+      "Nodded a lot"
+     ],
+     [
+      "Co-pilot shift",
+      "Sat still"
+     ],
+     [
+      "Work ethic",
+      "100% stuffed"
+     ],
+     [
+      "Farewell party",
+      "Teary"
+     ]
+    ],
+    "tr": [
+     [
+      "İş görüşmesi",
+      "Yapılmadı"
+     ],
+     [
+      "Forklift belgesi",
+      "İlk günden"
+     ],
+     [
+      "Kule ziyareti",
+      "Kafa salladı"
+     ],
+     [
+      "Yardımcı pilotluk",
+      "Kıpırdamadan"
+     ],
+     [
+      "Çalışkanlık",
+      "%100 dolgu"
+     ],
+     [
+      "Veda partisi",
+      "Duygusal"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#EEF8FA",
+    "ink": "#16244A",
+    "accent": "#D63A74",
+    "art": {
+     "file": "otterjob_paper.webp",
+     "sha256": "84a9bf9083eb74a57a2e5c1861e372b48f4dee533ddaa5447da3fb41a17bbea2"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "otterjob_header.webp",
+     "sha256": "0024236cca9874e49e466d531dc8aadfebf5c42f5e6c104a4ad09c3657809ec2"
+    },
+    "footer": {
+     "file": "otterjob_footer.webp",
+     "sha256": "440076380f1265cc5abe711a31da8b777f2f63f038fb89340aa7f6c71a3fc11a"
+    }
+   },
+   "stamp": {
+    "file": "otterjob_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -10,
+    "sha256": "d2d0d251b011f88ba43fcb4724a2952557e99a49cfcbed9466f58a58f93d9cf4"
+   },
+   "words": {
+    "shop": {
+     "en": "LOST AND FOUND HR",
+     "tr": "KAYIP EŞYA İK"
+    },
+    "address": {
+     "en": "Next to the baggage belt",
+     "tr": "Bagaj bandının yanı"
+    },
+    "cashier": {
+     "en": "SHIFT BOSS: A FORKLIFT",
+     "tr": "VARDİYA ŞEFİ: FORKLİFT"
+    },
+    "taxLabel": {
+     "en": "STUFFING TAX",
+     "tr": "DOLGU VERGİSİ"
+    },
+    "taxValue": {
+     "en": "A BIT OF FLUFF",
+     "tr": "BİR TUTAM PAMUK"
+    },
+    "total": {
+     "en": "LOST ITEM, NOW STAFF",
+     "tr": "KAYIPTI, KADROLU"
+    },
+    "payMethod": {
+     "en": "HUGS",
+     "tr": "SARILMA"
+    },
+    "payChange": {
+     "en": "NO OVERTIME",
+     "tr": "MESAİ YOK"
+    },
+    "vibeType": {
+     "en": "OVERQUALIFIED PLUSH",
+     "tr": "FAZLA YETENEKLİ PELUŞ"
+    },
+    "coupon": {
+     "en": "1 TRIAL SHIFT. MUST BE SOFT.",
+     "tr": "1 DENEME VARDİYASI. YUMUŞAK OLANA."
+    },
+    "fortune": {
+     "en": "Stay lost long enough and someone will give you a job.",
+     "tr": "Yeterince kaybolursan biri sana mutlaka iş verir."
+    },
+    "closing": {
+     "en": "SHIFT OVER. GOING HOME.",
+     "tr": "MESAİ BİTTİ, EVE DÖNÜŞ"
+    }
+   }
+  },
+  {
    "id": "trend_lawn_buck",
    "minApp": 23,
    "regions": [
