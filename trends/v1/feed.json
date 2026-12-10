@@ -3,6 +3,151 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_geminid_watch",
+   "minApp": 23,
+   "from": "2026-12-10",
+   "until": "2026-12-14",
+   "title": {
+    "en": "STAR WATCH OVERTIME",
+    "tr": "KAYAN YILDIZ MESAİSİ"
+   },
+   "tagline": {
+    "en": "Geminids peak Sunday night. Bring a blanket.",
+    "tr": "Geminid pazar gecesi zirvede. Battaniye al."
+   },
+   "items": {
+    "en": [
+     [
+      "Staying up late",
+      "Worth it"
+     ],
+     [
+      "Wishes made",
+      "Too many"
+     ],
+     [
+      "Stars counted",
+      "Lost count"
+     ],
+     [
+      "Phone photos",
+      "Black dots"
+     ],
+     [
+      "Warm tea",
+      "Gone cold"
+     ],
+     [
+      "Neck",
+      "Bent"
+     ]
+    ],
+    "tr": [
+     [
+      "Uykusuzluk",
+      "Değdi"
+     ],
+     [
+      "Dilek",
+      "Çok fazla"
+     ],
+     [
+      "Sayılan yıldız",
+      "Şaştım"
+     ],
+     [
+      "Telefon fotosu",
+      "Siyah nokta"
+     ],
+     [
+      "Sıcak çay",
+      "Soğudu"
+     ],
+     [
+      "Boyun",
+      "Eğik"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#EEF1FB",
+    "ink": "#16244A",
+    "accent": "#6A4DE0",
+    "art": {
+     "file": "geminid_paper.webp",
+     "sha256": "984176a098c9fae669d7aea687d0e258452200df8f78edf103e7f51e706a8bc6"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "geminid_header.webp",
+     "sha256": "54db7f5491a8a5b08b867602265db858badbff36700867616dfb9c78834423aa"
+    },
+    "footer": {
+     "file": "geminid_footer.webp",
+     "sha256": "e9a041350cc64d180421108d11e1ef45966238a47833589f616f694effc171c0"
+    }
+   },
+   "stamp": {
+    "file": "geminid_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -8,
+    "sha256": "f98eeeff46841484520fee7658fc03d27886a07b9b7f996bc45ecd4d135ba7c0"
+   },
+   "words": {
+    "shop": {
+     "en": "NIGHT SKY DESK",
+     "tr": "GECE GÖKYÜZÜ BÜROSU"
+    },
+    "address": {
+     "en": "Look up, a bit east",
+     "tr": "Yukarı bak, biraz doğuya"
+    },
+    "cashier": {
+     "en": "CLERK: A SLEEPY STAR",
+     "tr": "GÖREVLİ: UYKULU YILDIZ"
+    },
+    "taxLabel": {
+     "en": "WISH TAX",
+     "tr": "DİLEK VERGİSİ"
+    },
+    "taxValue": {
+     "en": "ONE, PLEASE",
+     "tr": "BİR TANE LÜTFEN"
+    },
+    "total": {
+     "en": "PEAK: 13-14 DEC",
+     "tr": "ZİRVE: 13-14 ARALIK"
+    },
+    "payMethod": {
+     "en": "WISHES",
+     "tr": "DİLEK"
+    },
+    "payChange": {
+     "en": "NO REFUNDS",
+     "tr": "İADE YOK"
+    },
+    "vibeType": {
+     "en": "OFFICIAL NIGHT OWL",
+     "tr": "RESMİ GECE KUŞU"
+    },
+    "coupon": {
+     "en": "1 WISH. SAY IT IN YOUR HEAD.",
+     "tr": "1 DİLEK. İÇİNDEN DE OLUR."
+    },
+    "fortune": {
+     "en": "Look up long enough and the sky gives in.",
+     "tr": "Yeterince bakarsan gökyüzü bir yıldız kaydırır."
+    },
+    "closing": {
+     "en": "GO INSIDE. IT'S COLD.",
+     "tr": "İÇERİ GİR, ÜŞÜDÜN"
+    }
+   }
+  },
+  {
    "id": "trend_otter_job",
    "minApp": 23,
    "regions": [
