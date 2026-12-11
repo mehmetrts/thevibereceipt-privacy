@@ -3,6 +3,158 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_yerli_mali",
+   "minApp": 23,
+   "from": "2026-12-11",
+   "until": "2026-12-18",
+   "regions": [
+    "TR"
+   ],
+   "title": {
+    "en": "FRUIT DAY IS TOMORROW",
+    "tr": "YARIN YERLİ MALI!"
+   },
+   "tagline": {
+    "en": "Announced at 10:47 PM, as is tradition.",
+    "tr": "Akşam 22.47'de gelen o cümle."
+   },
+   "items": {
+    "en": [
+     [
+      "News arrived",
+      "10:47 PM"
+     ],
+     [
+      "Tangerines",
+      "1 net bag"
+     ],
+     [
+      "Hazelnuts",
+      "A handful"
+     ],
+     [
+      "Börek",
+      "Next door"
+     ],
+     [
+      "Plating",
+      "On a napkin"
+     ],
+     [
+      "Classroom smell",
+      "Tangerine"
+     ]
+    ],
+    "tr": [
+     [
+      "Haber saati",
+      "22.47"
+     ],
+     [
+      "Mandalina",
+      "1 file"
+     ],
+     [
+      "Fındık",
+      "Bir avuç"
+     ],
+     [
+      "Börek",
+      "Komşudan"
+     ],
+     [
+      "Sunum",
+      "Peçetede"
+     ],
+     [
+      "Sınıf kokusu",
+      "Mandalina"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#FFF4E2",
+    "ink": "#2B1A0E",
+    "accent": "#F47A1F",
+    "art": {
+     "file": "yerli_paper.webp",
+     "sha256": "3b116b98a540c307cfb7c0f7b4011b3e4f3c21a302084ad5ec07ca5e0dcd604f"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "yerli_header.webp",
+     "sha256": "8466048299e61668fb707d106f577a16763d376b1c9ccaf64be433a2f3344e28"
+    },
+    "footer": {
+     "file": "yerli_footer.webp",
+     "sha256": "ea15df196dba835e22d62d626e7815169d6194ce8dae711fe891409925012341"
+    }
+   },
+   "stamp": {
+    "file": "yerli_stamp.webp",
+    "en": {
+     "file": "yerli_stamp_en.webp",
+     "sha256": "c10170f6754cb48168e7646e26a683828597a3b54a2ea86200e75325a09058ed"
+    },
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -9,
+    "sha256": "8d36d1fb31ce568378c0584de61366030305af60a8981bcf0b62b9c0d8cd4bdc"
+   },
+   "words": {
+    "shop": {
+     "en": "LATE NIGHT GROCER",
+     "tr": "SON DAKİKA MANAVI"
+    },
+    "address": {
+     "en": "Kitchen, by the fridge",
+     "tr": "Mutfak, dolabın önü"
+    },
+    "cashier": {
+     "en": "CLERK: TIRED PARENT",
+     "tr": "NÖBETÇİ: UYKULU VELİ"
+    },
+    "taxLabel": {
+     "en": "PEEL TAX",
+     "tr": "KABUK VERGİSİ"
+    },
+    "taxValue": {
+     "en": "UNDER THE DESK",
+     "tr": "SIRANIN ALTINDA"
+    },
+    "total": {
+     "en": "1 PLATE OF PRIDE",
+     "tr": "1 TABAK GURUR"
+    },
+    "payMethod": {
+     "en": "TANGERINES",
+     "tr": "MANDALİNA"
+    },
+    "payChange": {
+     "en": "KEEP THE NUTS",
+     "tr": "ÜSTÜ FINDIK"
+    },
+    "vibeType": {
+     "en": "LAST MINUTE PRO",
+     "tr": "SON DAKİKA USTASI"
+    },
+    "coupon": {
+     "en": "1 WARNING, ONE DAY EARLIER",
+     "tr": "1 GÜN ÖNCEDEN HABER"
+    },
+    "fortune": {
+     "en": "Next year you will hear it at bedtime too.",
+     "tr": "Seneye de haberi yatarken alacaksın."
+    },
+    "closing": {
+     "en": "BON APPETIT",
+     "tr": "AFİYET OLSUN"
+    }
+   }
+  },
+  {
    "id": "trend_geminid_watch",
    "minApp": 23,
    "from": "2026-12-10",
