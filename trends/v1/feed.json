@@ -3,6 +3,151 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_longest_night",
+   "minApp": 23,
+   "from": "2026-12-16",
+   "until": "2026-12-22",
+   "title": {
+    "en": "LONGEST NIGHT",
+    "tr": "EN UZUN GECE"
+   },
+   "tagline": {
+    "en": "Dark since lunch. Still only 7 PM.",
+    "tr": "Hava erken kararır, saat geçmez."
+   },
+   "items": {
+    "en": [
+     [
+      "Dark since",
+      "Lunch"
+     ],
+     [
+      "Clock check",
+      "Only 7 PM"
+     ],
+     [
+      "Pajamas on",
+      "Since 5"
+     ],
+     [
+      "Snack trips",
+      "11"
+     ],
+     [
+      "Blankets",
+      "3 deep"
+     ],
+     [
+      "Second dinner",
+      "Approved"
+     ]
+    ],
+    "tr": [
+     [
+      "Hava karardı",
+      "Öğle vakti"
+     ],
+     [
+      "Saate bakınca",
+      "Daha 7"
+     ],
+     [
+      "Pijama",
+      "5'ten beri"
+     ],
+     [
+      "Atıştırma turu",
+      "11"
+     ],
+     [
+      "Battaniye",
+      "3 kat"
+     ],
+     [
+      "İkinci yemek",
+      "Onaylandı"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#F1EDFF",
+    "ink": "#1D1B4B",
+    "accent": "#4B3FB5",
+    "art": {
+     "file": "longnight_paper.webp",
+     "sha256": "9a9333596c5b4d15dd7490d3a97a2e7d3d828471c7690b95d3ea6f1f26eddaa4"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "longnight_header.webp",
+     "sha256": "059f33b6f4b16d935caa82e0a7287ea1ed71807b9403f883bfb11faf263e665b"
+    },
+    "footer": {
+     "file": "longnight_footer.webp",
+     "sha256": "f90e0411a935de88aec4545712c7db8453abf188f2c00c7bb4324315c6f6e2e1"
+    }
+   },
+   "stamp": {
+    "file": "longnight_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -10,
+    "sha256": "6d1e629f5752361c77ffe26a5df6663b6684b957f9177ad9527daacfd9d813ec"
+   },
+   "words": {
+    "shop": {
+     "en": "NIGHT SHIFT SNACKS",
+     "tr": "GECE BÜFESİ"
+    },
+    "address": {
+     "en": "Sofa, under the blanket",
+     "tr": "Kanepe, battaniyenin altı"
+    },
+    "cashier": {
+     "en": "HALF ASLEEP",
+     "tr": "YARI UYKUDA"
+    },
+    "taxLabel": {
+     "en": "YAWN TAX",
+     "tr": "ESNEME VERGİSİ"
+    },
+    "taxValue": {
+     "en": "ONE PER HOUR",
+     "tr": "SAATTE BİR"
+    },
+    "total": {
+     "en": "STILL NIGHT",
+     "tr": "HÂLÂ GECE"
+    },
+    "payMethod": {
+     "en": "NAPS",
+     "tr": "ŞEKERLEME"
+    },
+    "payChange": {
+     "en": "2 LEFT",
+     "tr": "2 DAHA VAR"
+    },
+    "vibeType": {
+     "en": "PRO COCOONER",
+     "tr": "BATTANİYE MODU"
+    },
+    "coupon": {
+     "en": "1 HOUR OF DOING NOTHING",
+     "tr": "1 SAAT BOŞ OTURMA HAKKI"
+    },
+    "fortune": {
+     "en": "The sun will be back. Eventually.",
+     "tr": "Güneş dönecek. Bir ara."
+    },
+    "closing": {
+     "en": "SEE YOU AT SUNRISE",
+     "tr": "SABAHA GÖRÜŞÜRÜZ"
+    }
+   }
+  },
+  {
    "id": "trend_super_saturday",
    "minApp": 23,
    "regions": [
