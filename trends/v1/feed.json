@@ -3,6 +3,154 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_ship_panic",
+   "minApp": 23,
+   "from": "2026-12-17",
+   "until": "2026-12-21",
+   "regions": [
+    "US"
+   ],
+   "title": {
+    "en": "SHIPPING PANIC",
+    "tr": "KARGO PANİĞİ"
+   },
+   "tagline": {
+    "en": "Ground shipping has closed. Gifts are still in the cart.",
+    "tr": "Kargo son günü geçti. Hediyeler hâlâ sepette."
+   },
+   "items": {
+    "en": [
+     [
+      "Cart items",
+      "14"
+     ],
+     [
+      "Days left",
+      "Very few"
+     ],
+     [
+      "Rush fee",
+      "Ouch"
+     ],
+     [
+      "Gift ideas",
+      "0"
+     ],
+     [
+      "Tracking page",
+      "Checked 40x"
+     ],
+     [
+      "Gift card",
+      "Plan B"
+     ]
+    ],
+    "tr": [
+     [
+      "Sepetteki ürün",
+      "14"
+     ],
+     [
+      "Kalan gün",
+      "Pek az"
+     ],
+     [
+      "Acele zammı",
+      "Cep yandı"
+     ],
+     [
+      "Hediye fikri",
+      "0"
+     ],
+     [
+      "Takip sayfası",
+      "40 kez baktı"
+     ],
+     [
+      "Hediye çeki",
+      "Plan B"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#FFF4E0",
+    "ink": "#2B1D12",
+    "accent": "#D2452B",
+    "art": {
+     "file": "shippanic_paper.webp",
+     "sha256": "f89e9ccaad12d688e865a48c8024307dc8a1562eef55b713d94a4b65b2d80ec0"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "shippanic_header.webp",
+     "sha256": "4258bd624af2e868f8637ac08cd3b15c441a9967da257c7aa234a4bf02e63ba1"
+    },
+    "footer": {
+     "file": "shippanic_footer.webp",
+     "sha256": "40ee6fba0950049ca5a508fa03f37e58b8eae7209ab105a8c825f571fc876d16"
+    }
+   },
+   "stamp": {
+    "file": "shippanic_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -9,
+    "sha256": "53c4536ff3fc6d71ea0398162492c14d6b02a71c6d249c5e02fadbad60962a51"
+   },
+   "words": {
+    "shop": {
+     "en": "LAST CALL SHIPPING",
+     "tr": "SON ÇAĞRI KARGO"
+    },
+    "address": {
+     "en": "Cart, checkout page",
+     "tr": "Sepet, ödeme sayfası"
+    },
+    "cashier": {
+     "en": "PANICKING SHOPPER",
+     "tr": "TELAŞLI ALICI"
+    },
+    "taxLabel": {
+     "en": "RUSH FEE",
+     "tr": "ACELE ZAMMI"
+    },
+    "taxValue": {
+     "en": "WORTH IT?",
+     "tr": "DEĞER Mİ?"
+    },
+    "total": {
+     "en": "ARRIVES, MAYBE",
+     "tr": "BELKİ GELİR"
+    },
+    "payMethod": {
+     "en": "EXPRESS",
+     "tr": "HIZLI"
+    },
+    "payChange": {
+     "en": "NO CHANGE LEFT",
+     "tr": "PARA ÜSTÜ YOK"
+    },
+    "vibeType": {
+     "en": "LAST MINUTE PRO",
+     "tr": "SON DAKİKACI"
+    },
+    "coupon": {
+     "en": "1 FREE GIFT BOW",
+     "tr": "1 HEDİYE FİYONGU BEDAVA"
+    },
+    "fortune": {
+     "en": "Gift cards were invented for days like this.",
+     "tr": "Hediye çeki tam böyle günler için icat edildi."
+    },
+    "closing": {
+     "en": "WRAP IT LATER",
+     "tr": "PAKETİ SONRA SARARSIN"
+    }
+   }
+  },
+  {
    "id": "trend_longest_night",
    "minApp": 23,
    "from": "2026-12-16",
