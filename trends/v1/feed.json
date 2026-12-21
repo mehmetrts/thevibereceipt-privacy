@@ -3,6 +3,154 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_airport_rush",
+   "minApp": 23,
+   "from": "2026-12-21",
+   "until": "2026-12-27",
+   "regions": [
+    "US"
+   ],
+   "title": {
+    "en": "AIRPORT RUSH",
+    "tr": "HAVALİMANI KOŞUŞU"
+   },
+   "tagline": {
+    "en": "Everyone is flying home at once. The line knows it.",
+    "tr": "Herkes aynı anda eve uçuyor. Sıra bunu biliyor."
+   },
+   "items": {
+    "en": [
+     [
+      "Bag weight",
+      "Rounded down"
+     ],
+     [
+      "Shoes in bin",
+      "Both"
+     ],
+     [
+      "Line length",
+      "Loops twice"
+     ],
+     [
+      "Gate changes",
+      "3"
+     ],
+     [
+      "Snacks",
+      "Overpriced"
+     ],
+     [
+      "Neck pillow",
+      "Worn proudly"
+     ]
+    ],
+    "tr": [
+     [
+      "Çanta ağırlığı",
+      "Yuvarlandı"
+     ],
+     [
+      "Ayakkabılar",
+      "İkisi de"
+     ],
+     [
+      "Sıra uzunluğu",
+      "İki tur"
+     ],
+     [
+      "Kapı değişimi",
+      "3"
+     ],
+     [
+      "Atıştırmalık",
+      "Pahalı"
+     ],
+     [
+      "Boyun yastığı",
+      "Gururla"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#EAF4FF",
+    "ink": "#16283D",
+    "accent": "#2A5FB8",
+    "art": {
+     "file": "airport_paper.webp",
+     "sha256": "0476277ff4a8279cf9073b39166a7640bedbd48221d0573edf456dd109bde362"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "airport_header.webp",
+     "sha256": "b8855655d47c67b049d32f64771ba910c3d28a5e49379ad633fa447b4e75bd8e"
+    },
+    "footer": {
+     "file": "airport_footer.webp",
+     "sha256": "ca49d18961c9fe4bb7e7d41945a0349eabf07bec843ecc572dbca641381d05d0"
+    }
+   },
+   "stamp": {
+    "file": "airport_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -9,
+    "sha256": "5261250ea820ef2c5cd7b907130b1f8db153a96b4efb895ab786f74da28a547b"
+   },
+   "words": {
+    "shop": {
+     "en": "TERMINAL CROWD CO",
+     "tr": "TERMİNAL KALABALIK"
+    },
+    "address": {
+     "en": "Terminal, gate area",
+     "tr": "Terminal, kapı önü"
+    },
+    "cashier": {
+     "en": "BAG DROP HERO",
+     "tr": "ÇANTA BIRAKMA USTASI"
+    },
+    "taxLabel": {
+     "en": "CARRY-ON TAX",
+     "tr": "KABİN ÇANTA VERGİSİ"
+    },
+    "taxValue": {
+     "en": "SQUEEZE IT IN",
+     "tr": "SIĞDIRIRIZ"
+    },
+    "total": {
+     "en": "MAKES THE FLIGHT",
+     "tr": "UÇUŞA YETİŞTİ"
+    },
+    "payMethod": {
+     "en": "TAP & RUN",
+     "tr": "KOŞARAK"
+    },
+    "payChange": {
+     "en": "COFFEE LEFT",
+     "tr": "KAHVE KALDI"
+    },
+    "vibeType": {
+     "en": "GATE SPRINTER",
+     "tr": "KAPIYA KOŞAN"
+    },
+    "coupon": {
+     "en": "1 FREE LEG STRETCH",
+     "tr": "1 BEDAVA BACAK GERME"
+    },
+    "fortune": {
+     "en": "Arrive early, they said. Everyone did.",
+     "tr": "Erken gel dediler. Herkes erken geldi."
+    },
+    "closing": {
+     "en": "PACK LIGHT NEXT TIME",
+     "tr": "BİR DAHAKİ SEFERE HAFİF"
+    }
+   }
+  },
+  {
    "id": "trend_ship_panic",
    "minApp": 23,
    "from": "2026-12-17",
