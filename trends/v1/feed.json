@@ -3,6 +3,209 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_my_2026",
+   "minApp": 23,
+   "from": "2026-12-26",
+   "until": "2027-01-02",
+   "title": {
+    "en": "MY 2026 RECEIPT",
+    "tr": "2026 FİŞİM"
+   },
+   "tagline": {
+    "en": "Tap a blank line and write your year.",
+    "tr": "Boş bir satıra dokun, yılını kendin yaz."
+   },
+   "items": {
+    "en": [
+     [
+      "Days used",
+      "All 365"
+     ],
+     [
+      "What I learned",
+      "_______"
+     ],
+     [
+      "Unfinished",
+      "Carried over"
+     ],
+     [
+      "Made me laugh",
+      "_______"
+     ],
+     [
+      "Broken promise",
+      "The gym"
+     ],
+     [
+      "Taking into 2027",
+      "_______"
+     ]
+    ],
+    "tr": [
+     [
+      "Kullanılan gün",
+      "365, hepsi"
+     ],
+     [
+      "Bu yıl öğrendiğim",
+      "_______"
+     ],
+     [
+      "Yarım kalan",
+      "Gelecek yıla"
+     ],
+     [
+      "Beni güldüren",
+      "_______"
+     ],
+     [
+      "Unutulan söz",
+      "Spor salonu"
+     ],
+     [
+      "2027'ye taşıdığım",
+      "_______"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#FFF7E6",
+    "ink": "#16213E",
+    "accent": "#FFB703",
+    "art": {
+     "file": "my2026_paper.webp",
+     "sha256": "a8b94c2566b97601f0150232ab99b02039de74a5d20c0a0759a25e3ef589a324"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "my2026_header.webp",
+     "sha256": "61a0e5d0e58db7def19e691c31902048dada8b27510dc304a3c3070887f7eabe"
+    },
+    "footer": {
+     "file": "my2026_footer.webp",
+     "sha256": "3ebb22c7bd47c950aeb59eb26eb1d3cc7f04cbafd4f79ad75eeb6f6838830bc8"
+    }
+   },
+   "stamp": {
+    "file": "my2026_stamp.webp",
+    "en": {
+     "file": "my2026_stamp_en.webp",
+     "sha256": "4992507dd4aa30fa686cfd9c927ea924dbe8cf364515201f6fb7aa63d330701f"
+    },
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -8,
+    "sha256": "2b3be6dde067f06806e2722e2b634ed675ae9204ea434c36538a20fbb98847a8"
+   },
+   "words": {
+    "shop": {
+     "en": "YEAR-END REGISTER",
+     "tr": "YIL SONU KASASI"
+    },
+    "address": {
+     "en": "Last page of the calendar",
+     "tr": "Takvimin son yaprağı"
+    },
+    "cashier": {
+     "en": "WRITER: YOU",
+     "tr": "YAZAN: SEN"
+    },
+    "taxLabel": {
+     "en": "REGRET TAX",
+     "tr": "PİŞMANLIK VERGİSİ"
+    },
+    "taxValue": {
+     "en": "ZERO, IT HAPPENED",
+     "tr": "SIFIR, YAŞANDI"
+    },
+    "total": {
+     "en": "1 YEAR, MY WORDS",
+     "tr": "1 YIL, KENDİ ELİMLE"
+    },
+    "payMethod": {
+     "en": "EXPERIENCE",
+     "tr": "TECRÜBE"
+    },
+    "payChange": {
+     "en": "CHANGE: 2027",
+     "tr": "ÜSTÜ 2027"
+    },
+    "vibeType": {
+     "en": "SELF-WRITTEN",
+     "tr": "YAZARI KENDİSİ"
+    },
+    "coupon": {
+     "en": "ONE FRESH START, ANY DAY OF 2027",
+     "tr": "2027'DE 1 KEZ BAŞTAN BAŞLAMA HAKKI"
+    },
+    "fortune": {
+     "en": "The best line on this receipt is the one you write.",
+     "tr": "Bu fişin en iyi satırını sen yazacaksın."
+    },
+    "closing": {
+     "en": "CARRY THIS INTO 2027",
+     "tr": "YENİ YILA BU FİŞLE GİR"
+    }
+   },
+   "short": {
+    "items": {
+     "en": [
+      [
+       "Days used",
+       "All 365"
+      ],
+      [
+       "What I learned",
+       "_______"
+      ],
+      [
+       "Unfinished",
+       "Carried over"
+      ],
+      [
+       "Taking into 2027",
+       "_______"
+      ]
+     ],
+     "tr": [
+      [
+       "Kullanılan gün",
+       "365, hepsi"
+      ],
+      [
+       "Bu yıl öğrendiğim",
+       "_______"
+      ],
+      [
+       "Yarım kalan",
+       "Gelecek yıla"
+      ],
+      [
+       "2027'ye taşıdığım",
+       "_______"
+      ]
+     ]
+    },
+    "closing": {
+     "en": [
+      "31 DECEMBER",
+      "YOUR LINE NOW"
+     ],
+     "tr": [
+      "31 ARALIK",
+      "SATIR SENDE"
+     ]
+    }
+   },
+   "motion": {
+    "file": "my2026_motion.json",
+    "sha256": "c00898c23e936c3ab5fc22bd883379228d9f5b6e857c7fed670bd605ca7735e3"
+   }
+  },
+  {
    "id": "trend_airport_rush",
    "minApp": 23,
    "from": "2026-12-21",
