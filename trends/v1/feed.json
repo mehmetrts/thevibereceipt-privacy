@@ -3,6 +3,151 @@
  "removed": [],
  "trends": [
   {
+   "id": "trend_grape_escape",
+   "minApp": 23,
+   "from": "2026-12-28",
+   "until": "2027-01-01",
+   "title": {
+    "en": "THE TWELFTH GRAPE",
+    "tr": "ON İKİNCİ ÜZÜM"
+   },
+   "tagline": {
+    "en": "Twelve grapes. Eleven wishes. One out-of-office reply.",
+    "tr": "On iki üzümden biri yıllık izne ayrıldı."
+   },
+   "items": {
+    "en": [
+     [
+      "Grapes booked",
+      "12"
+     ],
+     [
+      "Midnight roll call",
+      "11"
+     ],
+     [
+      "Missing month",
+      "December"
+     ],
+     [
+      "Tiny suitcases",
+      "1"
+     ],
+     [
+      "Distance traveled",
+      "2 feet"
+     ],
+     [
+      "Resort",
+      "Under a sofa"
+     ]
+    ],
+    "tr": [
+     [
+      "Üzüm siparişi",
+      "12 tane"
+     ],
+     [
+      "Saat 00.00’da",
+      "11 tane"
+     ],
+     [
+      "Eksik ay",
+      "Aralık"
+     ],
+     [
+      "Minik bavul",
+      "1 adet"
+     ],
+     [
+      "Kat edilen yol",
+      "60 cm"
+     ],
+     [
+      "Tatil beldesi",
+      "Kanepe altı"
+     ]
+    ]
+   },
+   "paper": {
+    "color": "#FFFAE9",
+    "ink": "#291839",
+    "accent": "#712976",
+    "art": {
+     "file": "getaway_paper.webp",
+     "sha256": "0456222266175ac374546f7e07298ece7a540fc11a87b9b20ee3dc714fef24d1"
+    }
+   },
+   "art": {
+    "header": {
+     "file": "getaway_header.webp",
+     "sha256": "f997bada2ecc8a822f9f4be9a8e490989c84f2a02c25b6a6d799e0d4b8a92519"
+    },
+    "footer": {
+     "file": "getaway_footer.webp",
+     "sha256": "cd4f0f7139a0163c2a5e16ceb56e0bcc9430e7779cb2764059c0ef051d6c1fd7"
+    }
+   },
+   "stamp": {
+    "file": "getaway_stamp.webp",
+    "x": 0,
+    "y": 0,
+    "scale": 0.85,
+    "rotation": -10,
+    "sha256": "8559ee6480af9c1f2d9ca67a672e50707a233d84ab18730ab6e421b2c6d1ab0f"
+   },
+   "words": {
+    "shop": {
+     "en": "MIDNIGHT TRAVEL",
+     "tr": "GECE YARISI TURİZM"
+    },
+    "address": {
+     "en": "Fruit bowl, departures lounge",
+     "tr": "Meyve kâsesi, giden yolcu katı"
+    },
+    "cashier": {
+     "en": "THE OTHER ELEVEN",
+     "tr": "DİĞER ON BİR ÜZÜM"
+    },
+    "taxLabel": {
+     "en": "BAGGAGE FEE",
+     "tr": "BAGAJ ÜCRETİ"
+    },
+    "taxValue": {
+     "en": "2 SEEDS",
+     "tr": "2 ÇEKİRDEK"
+    },
+    "total": {
+     "en": "11 WISHES, 1 TRIP",
+     "tr": "11 DİLEK, 1 TATİL"
+    },
+    "payMethod": {
+     "en": "POINTS",
+     "tr": "PUANLA"
+    },
+    "payChange": {
+     "en": "NO RETURN",
+     "tr": "TEK YÖN"
+    },
+    "vibeType": {
+     "en": "OUT OF OFFICE",
+     "tr": "YILLIK İZİNDE"
+    },
+    "coupon": {
+     "en": "FREE PASS TO THE CRUMB BUFFET",
+     "tr": "KIRINTI BÜFESİNE ÜCRETSİZ GİRİŞ"
+    },
+    "fortune": {
+     "en": "We all wished for a vacation. Only one of us packed.",
+     "tr": "Hepimiz tatil diledik. Bir tek o bavul hazırladı."
+    },
+    "closing": {
+     "en": "BACK NEXT YEAR",
+     "tr": "SENEYE GÖRÜŞÜRÜZ"
+    }
+   }
+  },
+  {
    "id": "trend_my_2026",
    "minApp": 23,
    "from": "2026-12-26",
